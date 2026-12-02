@@ -268,64 +268,6 @@ export interface PremiumMarketingComponentProperties_LocalizedString {
     };
 }
 /**
- * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle
- */
-export interface PremiumMarketingComponentProperties_HelpArticle {
-    /**
-     * @generated from protobuf field: string id = 1
-     */
-    id: string;
-    /**
-     * @generated from protobuf field: string link_text = 2
-     */
-    linkText: string;
-    /**
-     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized = 3
-     */
-    linkTextLocalized?: PremiumMarketingComponentProperties_LocalizedString;
-}
-/**
- * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard
- */
-export interface PremiumMarketingComponentProperties_FeatureCard {
-    /**
-     * @generated from protobuf field: string header = 1
-     */
-    header: string;
-    /**
-     * @generated from protobuf field: string pill = 2
-     */
-    pill: string;
-    /**
-     * @generated from protobuf field: string body = 3
-     */
-    body: string;
-    /**
-     * @generated from protobuf field: string image_link = 4
-     */
-    imageLink: string;
-    /**
-     * @generated from protobuf field: string image_link_light_theme = 5
-     */
-    imageLinkLightTheme: string;
-    /**
-     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized = 6
-     */
-    headerLocalized?: PremiumMarketingComponentProperties_LocalizedString;
-    /**
-     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized = 7
-     */
-    pillLocalized?: PremiumMarketingComponentProperties_LocalizedString;
-    /**
-     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized = 8
-     */
-    bodyLocalized?: PremiumMarketingComponentProperties_LocalizedString;
-    /**
-     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article = 9
-     */
-    helpArticle?: PremiumMarketingComponentProperties_HelpArticle;
-}
-/**
  * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.CTAButton
  */
 export interface PremiumMarketingComponentProperties_CTAButton {
@@ -399,6 +341,23 @@ export interface PremiumMarketingComponentProperties_Variant1Storage {
     };
 }
 /**
+ * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle
+ */
+export interface PremiumMarketingComponentProperties_HelpArticle {
+    /**
+     * @generated from protobuf field: string id = 1
+     */
+    id: string;
+    /**
+     * @generated from protobuf field: string link_text = 2
+     */
+    linkText: string;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized = 3
+     */
+    linkTextLocalized?: PremiumMarketingComponentProperties_LocalizedString;
+}
+/**
  * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.Disclaimer
  */
 export interface PremiumMarketingComponentProperties_Disclaimer {
@@ -414,6 +373,47 @@ export interface PremiumMarketingComponentProperties_Disclaimer {
      * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString disclaimer_text_localized = 3
      */
     disclaimerTextLocalized?: PremiumMarketingComponentProperties_LocalizedString;
+}
+/**
+ * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard
+ */
+export interface PremiumMarketingComponentProperties_FeatureCard {
+    /**
+     * @generated from protobuf field: string header = 1
+     */
+    header: string;
+    /**
+     * @generated from protobuf field: string pill = 2
+     */
+    pill: string;
+    /**
+     * @generated from protobuf field: string body = 3
+     */
+    body: string;
+    /**
+     * @generated from protobuf field: string image_link = 4
+     */
+    imageLink: string;
+    /**
+     * @generated from protobuf field: string image_link_light_theme = 5
+     */
+    imageLinkLightTheme: string;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized = 6
+     */
+    headerLocalized?: PremiumMarketingComponentProperties_LocalizedString;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized = 7
+     */
+    pillLocalized?: PremiumMarketingComponentProperties_LocalizedString;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized = 8
+     */
+    bodyLocalized?: PremiumMarketingComponentProperties_LocalizedString;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article = 9
+     */
+    helpArticle?: PremiumMarketingComponentProperties_HelpArticle;
 }
 /**
  * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AnnouncementModalVariant1Properties
@@ -435,10 +435,6 @@ export interface PremiumMarketingComponentProperties_AnnouncementModalVariant1Pr
      * @generated from protobuf field: string help_article_id = 4
      */
     helpArticleId: string;
-    /**
-     * @generated from protobuf field: repeated discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard feature_cards = 5
-     */
-    featureCards: PremiumMarketingComponentProperties_FeatureCard[];
     /**
      * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.CTAButton button = 6
      */
@@ -495,6 +491,10 @@ export interface PremiumMarketingComponentProperties_AnnouncementModalVariant1Pr
      * @generated from protobuf field: string body = 12
      */
     body: string;
+    /**
+     * @generated from protobuf field: repeated discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard feature_cards = 5
+     */
+    featureCards: PremiumMarketingComponentProperties_FeatureCard[];
 }
 /**
  * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ThemeAwareAsset
@@ -4190,7 +4190,15 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER = 914;
      */
-    CHANNEL_TABS_UPSELL_POPOVER = 914
+    CHANNEL_TABS_UPSELL_POPOVER = 914,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK = 915;
+     */
+    PLAYABLE_INTRO_COACHMARK = 915,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN = 916;
+     */
+    GAME_EXIT_PROMO_CAMPAIGN = 916
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
@@ -4831,175 +4839,6 @@ class PremiumMarketingComponentProperties_LocalizedString$Type extends MessageTy
  */
 export const PremiumMarketingComponentProperties_LocalizedString = new PremiumMarketingComponentProperties_LocalizedString$Type();
 // @generated message type with reflection information, may provide speed optimized methods
-class PremiumMarketingComponentProperties_HelpArticle$Type extends MessageType<PremiumMarketingComponentProperties_HelpArticle> {
-    constructor() {
-        super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle", [
-            { no: 1, name: "id", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 2, name: "link_text", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 3, name: "link_text_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString }
-        ]);
-    }
-    create(value?: PartialMessage<PremiumMarketingComponentProperties_HelpArticle>): PremiumMarketingComponentProperties_HelpArticle {
-        const message = globalThis.Object.create((this.messagePrototype!));
-        message.id = "";
-        message.linkText = "";
-        if (value !== undefined)
-            reflectionMergePartial<PremiumMarketingComponentProperties_HelpArticle>(this, message, value);
-        return message;
-    }
-    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PremiumMarketingComponentProperties_HelpArticle): PremiumMarketingComponentProperties_HelpArticle {
-        let message = target ?? this.create(), end = reader.pos + length;
-        while (reader.pos < end) {
-            let [fieldNo, wireType] = reader.tag();
-            switch (fieldNo) {
-                case /* string id */ 1:
-                    message.id = reader.string();
-                    break;
-                case /* string link_text */ 2:
-                    message.linkText = reader.string();
-                    break;
-                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized */ 3:
-                    message.linkTextLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.linkTextLocalized);
-                    break;
-                default:
-                    let u = options.readUnknownField;
-                    if (u === "throw")
-                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
-                    let d = reader.skip(wireType);
-                    if (u !== false)
-                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
-            }
-        }
-        return message;
-    }
-    internalBinaryWrite(message: PremiumMarketingComponentProperties_HelpArticle, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
-        /* string id = 1; */
-        if (message.id !== "")
-            writer.tag(1, WireType.LengthDelimited).string(message.id);
-        /* string link_text = 2; */
-        if (message.linkText !== "")
-            writer.tag(2, WireType.LengthDelimited).string(message.linkText);
-        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized = 3; */
-        if (message.linkTextLocalized)
-            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.linkTextLocalized, writer.tag(3, WireType.LengthDelimited).fork(), options).join();
-        let u = options.writeUnknownFields;
-        if (u !== false)
-            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
-        return writer;
-    }
-}
-/**
- * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle
- */
-export const PremiumMarketingComponentProperties_HelpArticle = new PremiumMarketingComponentProperties_HelpArticle$Type();
-// @generated message type with reflection information, may provide speed optimized methods
-class PremiumMarketingComponentProperties_FeatureCard$Type extends MessageType<PremiumMarketingComponentProperties_FeatureCard> {
-    constructor() {
-        super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard", [
-            { no: 1, name: "header", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 2, name: "pill", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 3, name: "body", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 4, name: "image_link", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 5, name: "image_link_light_theme", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 6, name: "header_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
-            { no: 7, name: "pill_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
-            { no: 8, name: "body_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
-            { no: 9, name: "help_article", kind: "message", T: () => PremiumMarketingComponentProperties_HelpArticle }
-        ]);
-    }
-    create(value?: PartialMessage<PremiumMarketingComponentProperties_FeatureCard>): PremiumMarketingComponentProperties_FeatureCard {
-        const message = globalThis.Object.create((this.messagePrototype!));
-        message.header = "";
-        message.pill = "";
-        message.body = "";
-        message.imageLink = "";
-        message.imageLinkLightTheme = "";
-        if (value !== undefined)
-            reflectionMergePartial<PremiumMarketingComponentProperties_FeatureCard>(this, message, value);
-        return message;
-    }
-    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PremiumMarketingComponentProperties_FeatureCard): PremiumMarketingComponentProperties_FeatureCard {
-        let message = target ?? this.create(), end = reader.pos + length;
-        while (reader.pos < end) {
-            let [fieldNo, wireType] = reader.tag();
-            switch (fieldNo) {
-                case /* string header */ 1:
-                    message.header = reader.string();
-                    break;
-                case /* string pill */ 2:
-                    message.pill = reader.string();
-                    break;
-                case /* string body */ 3:
-                    message.body = reader.string();
-                    break;
-                case /* string image_link */ 4:
-                    message.imageLink = reader.string();
-                    break;
-                case /* string image_link_light_theme */ 5:
-                    message.imageLinkLightTheme = reader.string();
-                    break;
-                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized */ 6:
-                    message.headerLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.headerLocalized);
-                    break;
-                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized */ 7:
-                    message.pillLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.pillLocalized);
-                    break;
-                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized */ 8:
-                    message.bodyLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.bodyLocalized);
-                    break;
-                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article */ 9:
-                    message.helpArticle = PremiumMarketingComponentProperties_HelpArticle.internalBinaryRead(reader, reader.uint32(), options, message.helpArticle);
-                    break;
-                default:
-                    let u = options.readUnknownField;
-                    if (u === "throw")
-                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
-                    let d = reader.skip(wireType);
-                    if (u !== false)
-                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
-            }
-        }
-        return message;
-    }
-    internalBinaryWrite(message: PremiumMarketingComponentProperties_FeatureCard, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
-        /* string header = 1; */
-        if (message.header !== "")
-            writer.tag(1, WireType.LengthDelimited).string(message.header);
-        /* string pill = 2; */
-        if (message.pill !== "")
-            writer.tag(2, WireType.LengthDelimited).string(message.pill);
-        /* string body = 3; */
-        if (message.body !== "")
-            writer.tag(3, WireType.LengthDelimited).string(message.body);
-        /* string image_link = 4; */
-        if (message.imageLink !== "")
-            writer.tag(4, WireType.LengthDelimited).string(message.imageLink);
-        /* string image_link_light_theme = 5; */
-        if (message.imageLinkLightTheme !== "")
-            writer.tag(5, WireType.LengthDelimited).string(message.imageLinkLightTheme);
-        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized = 6; */
-        if (message.headerLocalized)
-            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.headerLocalized, writer.tag(6, WireType.LengthDelimited).fork(), options).join();
-        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized = 7; */
-        if (message.pillLocalized)
-            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.pillLocalized, writer.tag(7, WireType.LengthDelimited).fork(), options).join();
-        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized = 8; */
-        if (message.bodyLocalized)
-            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.bodyLocalized, writer.tag(8, WireType.LengthDelimited).fork(), options).join();
-        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article = 9; */
-        if (message.helpArticle)
-            PremiumMarketingComponentProperties_HelpArticle.internalBinaryWrite(message.helpArticle, writer.tag(9, WireType.LengthDelimited).fork(), options).join();
-        let u = options.writeUnknownFields;
-        if (u !== false)
-            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
-        return writer;
-    }
-}
-/**
- * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard
- */
-export const PremiumMarketingComponentProperties_FeatureCard = new PremiumMarketingComponentProperties_FeatureCard$Type();
-// @generated message type with reflection information, may provide speed optimized methods
 class PremiumMarketingComponentProperties_CTAButton$Type extends MessageType<PremiumMarketingComponentProperties_CTAButton> {
     constructor() {
         super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.CTAButton", [
@@ -5266,6 +5105,68 @@ class PremiumMarketingComponentProperties_Variant1Storage$Type extends MessageTy
  */
 export const PremiumMarketingComponentProperties_Variant1Storage = new PremiumMarketingComponentProperties_Variant1Storage$Type();
 // @generated message type with reflection information, may provide speed optimized methods
+class PremiumMarketingComponentProperties_HelpArticle$Type extends MessageType<PremiumMarketingComponentProperties_HelpArticle> {
+    constructor() {
+        super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle", [
+            { no: 1, name: "id", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 2, name: "link_text", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 3, name: "link_text_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString }
+        ]);
+    }
+    create(value?: PartialMessage<PremiumMarketingComponentProperties_HelpArticle>): PremiumMarketingComponentProperties_HelpArticle {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.id = "";
+        message.linkText = "";
+        if (value !== undefined)
+            reflectionMergePartial<PremiumMarketingComponentProperties_HelpArticle>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PremiumMarketingComponentProperties_HelpArticle): PremiumMarketingComponentProperties_HelpArticle {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* string id */ 1:
+                    message.id = reader.string();
+                    break;
+                case /* string link_text */ 2:
+                    message.linkText = reader.string();
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized */ 3:
+                    message.linkTextLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.linkTextLocalized);
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: PremiumMarketingComponentProperties_HelpArticle, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* string id = 1; */
+        if (message.id !== "")
+            writer.tag(1, WireType.LengthDelimited).string(message.id);
+        /* string link_text = 2; */
+        if (message.linkText !== "")
+            writer.tag(2, WireType.LengthDelimited).string(message.linkText);
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString link_text_localized = 3; */
+        if (message.linkTextLocalized)
+            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.linkTextLocalized, writer.tag(3, WireType.LengthDelimited).fork(), options).join();
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle
+ */
+export const PremiumMarketingComponentProperties_HelpArticle = new PremiumMarketingComponentProperties_HelpArticle$Type();
+// @generated message type with reflection information, may provide speed optimized methods
 class PremiumMarketingComponentProperties_Disclaimer$Type extends MessageType<PremiumMarketingComponentProperties_Disclaimer> {
     constructor() {
         super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.Disclaimer", [
@@ -5327,6 +5228,113 @@ class PremiumMarketingComponentProperties_Disclaimer$Type extends MessageType<Pr
  */
 export const PremiumMarketingComponentProperties_Disclaimer = new PremiumMarketingComponentProperties_Disclaimer$Type();
 // @generated message type with reflection information, may provide speed optimized methods
+class PremiumMarketingComponentProperties_FeatureCard$Type extends MessageType<PremiumMarketingComponentProperties_FeatureCard> {
+    constructor() {
+        super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard", [
+            { no: 1, name: "header", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 2, name: "pill", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 3, name: "body", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 4, name: "image_link", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 5, name: "image_link_light_theme", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 6, name: "header_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
+            { no: 7, name: "pill_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
+            { no: 8, name: "body_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
+            { no: 9, name: "help_article", kind: "message", T: () => PremiumMarketingComponentProperties_HelpArticle }
+        ]);
+    }
+    create(value?: PartialMessage<PremiumMarketingComponentProperties_FeatureCard>): PremiumMarketingComponentProperties_FeatureCard {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.header = "";
+        message.pill = "";
+        message.body = "";
+        message.imageLink = "";
+        message.imageLinkLightTheme = "";
+        if (value !== undefined)
+            reflectionMergePartial<PremiumMarketingComponentProperties_FeatureCard>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PremiumMarketingComponentProperties_FeatureCard): PremiumMarketingComponentProperties_FeatureCard {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* string header */ 1:
+                    message.header = reader.string();
+                    break;
+                case /* string pill */ 2:
+                    message.pill = reader.string();
+                    break;
+                case /* string body */ 3:
+                    message.body = reader.string();
+                    break;
+                case /* string image_link */ 4:
+                    message.imageLink = reader.string();
+                    break;
+                case /* string image_link_light_theme */ 5:
+                    message.imageLinkLightTheme = reader.string();
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized */ 6:
+                    message.headerLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.headerLocalized);
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized */ 7:
+                    message.pillLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.pillLocalized);
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized */ 8:
+                    message.bodyLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.bodyLocalized);
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article */ 9:
+                    message.helpArticle = PremiumMarketingComponentProperties_HelpArticle.internalBinaryRead(reader, reader.uint32(), options, message.helpArticle);
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: PremiumMarketingComponentProperties_FeatureCard, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* string header = 1; */
+        if (message.header !== "")
+            writer.tag(1, WireType.LengthDelimited).string(message.header);
+        /* string pill = 2; */
+        if (message.pill !== "")
+            writer.tag(2, WireType.LengthDelimited).string(message.pill);
+        /* string body = 3; */
+        if (message.body !== "")
+            writer.tag(3, WireType.LengthDelimited).string(message.body);
+        /* string image_link = 4; */
+        if (message.imageLink !== "")
+            writer.tag(4, WireType.LengthDelimited).string(message.imageLink);
+        /* string image_link_light_theme = 5; */
+        if (message.imageLinkLightTheme !== "")
+            writer.tag(5, WireType.LengthDelimited).string(message.imageLinkLightTheme);
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString header_localized = 6; */
+        if (message.headerLocalized)
+            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.headerLocalized, writer.tag(6, WireType.LengthDelimited).fork(), options).join();
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString pill_localized = 7; */
+        if (message.pillLocalized)
+            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.pillLocalized, writer.tag(7, WireType.LengthDelimited).fork(), options).join();
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString body_localized = 8; */
+        if (message.bodyLocalized)
+            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.bodyLocalized, writer.tag(8, WireType.LengthDelimited).fork(), options).join();
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.HelpArticle help_article = 9; */
+        if (message.helpArticle)
+            PremiumMarketingComponentProperties_HelpArticle.internalBinaryWrite(message.helpArticle, writer.tag(9, WireType.LengthDelimited).fork(), options).join();
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard
+ */
+export const PremiumMarketingComponentProperties_FeatureCard = new PremiumMarketingComponentProperties_FeatureCard$Type();
+// @generated message type with reflection information, may provide speed optimized methods
 class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Type extends MessageType<PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties> {
     constructor() {
         super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AnnouncementModalVariant1Properties", [
@@ -5334,7 +5342,6 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
             { no: 2, name: "subheader", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
             { no: 3, name: "video_link", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
             { no: 4, name: "help_article_id", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 5, name: "feature_cards", kind: "message", repeat: 2 /*RepeatType.UNPACKED*/, T: () => PremiumMarketingComponentProperties_FeatureCard },
             { no: 6, name: "button", kind: "message", T: () => PremiumMarketingComponentProperties_CTAButton },
             { no: 8, name: "hero_art_video_link_light_theme", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
             { no: 9, name: "hero_art_image_link_dark_theme", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
@@ -5348,7 +5355,8 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
             { no: 20, name: "subheader_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
             { no: 21, name: "modal_top_pill_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString },
             { no: 7, name: "dismiss_key", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
-            { no: 12, name: "body", kind: "scalar", T: 9 /*ScalarType.STRING*/ }
+            { no: 12, name: "body", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 5, name: "feature_cards", kind: "message", repeat: 2 /*RepeatType.UNPACKED*/, T: () => PremiumMarketingComponentProperties_FeatureCard }
         ]);
     }
     create(value?: PartialMessage<PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties>): PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties {
@@ -5357,7 +5365,6 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
         message.subheader = "";
         message.videoLink = "";
         message.helpArticleId = "";
-        message.featureCards = [];
         message.heroArtVideoLinkLightTheme = "";
         message.heroArtImageLinkDarkTheme = "";
         message.heroArtImageLinkLightTheme = "";
@@ -5365,6 +5372,7 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
         message.heroArtVideoSubtitles = [];
         message.dismissKey = "";
         message.body = "";
+        message.featureCards = [];
         if (value !== undefined)
             reflectionMergePartial<PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties>(this, message, value);
         return message;
@@ -5385,9 +5393,6 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
                     break;
                 case /* string help_article_id */ 4:
                     message.helpArticleId = reader.string();
-                    break;
-                case /* repeated discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard feature_cards */ 5:
-                    message.featureCards.push(PremiumMarketingComponentProperties_FeatureCard.internalBinaryRead(reader, reader.uint32(), options));
                     break;
                 case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.CTAButton button */ 6:
                     message.button = PremiumMarketingComponentProperties_CTAButton.internalBinaryRead(reader, reader.uint32(), options, message.button);
@@ -5430,6 +5435,9 @@ class PremiumMarketingComponentProperties_AnnouncementModalVariant1Properties$Ty
                     break;
                 case /* string body */ 12:
                     message.body = reader.string();
+                    break;
+                case /* repeated discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.FeatureCard feature_cards */ 5:
+                    message.featureCards.push(PremiumMarketingComponentProperties_FeatureCard.internalBinaryRead(reader, reader.uint32(), options));
                     break;
                 default:
                     let u = options.readUnknownField;

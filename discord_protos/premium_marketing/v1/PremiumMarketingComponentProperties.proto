@@ -5,29 +5,6 @@ import "google/protobuf/wrappers.proto";
 package discord_protos.premium_marketing.v1;
 
 message PremiumMarketingComponentProperties {
-  message LocalizedString {
-    string default = 1;
-    map<string, string> localizations = 2;
-  }
-
-  message HelpArticle {
-    string id = 1;
-    string link_text = 2;
-    optional LocalizedString link_text_localized = 3;
-  }
-
-  message FeatureCard {
-    string header = 1;
-    string pill = 2;
-    string body = 3;
-    string image_link = 4;
-    string image_link_light_theme = 5;
-    optional LocalizedString header_localized = 6;
-    optional LocalizedString pill_localized = 7;
-    optional LocalizedString body_localized = 8;
-    optional HelpArticle help_article = 9;
-  }
-
   enum ButtonAction {
     BUTTON_ACTION_UNSPECIFIED = 0;
     BUTTON_ACTION_OPEN_MARKETING_PAGE = 1;
@@ -40,6 +17,11 @@ message PremiumMarketingComponentProperties {
     BUTTON_ACTION_OPEN_GUILD_BOOST_CHECKOUT = 8;
     BUTTON_ACTION_OPEN_SHOP = 9;
     BUTTON_ACTION_OPEN_GIFT_MODAL = 10;
+  }
+
+  message LocalizedString {
+    string default = 1;
+    map<string, string> localizations = 2;
   }
 
   enum GiftModalDestination {
@@ -70,10 +52,28 @@ message PremiumMarketingComponentProperties {
     map<string, string> hero_art_video_subtitle_links = 3;
   }
 
+  message HelpArticle {
+    string id = 1;
+    string link_text = 2;
+    optional LocalizedString link_text_localized = 3;
+  }
+
   message Disclaimer {
     string disclaimer_text = 1;
     optional HelpArticle disclaimer_help_article = 2;
     optional LocalizedString disclaimer_text_localized = 3;
+  }
+
+  message FeatureCard {
+    string header = 1;
+    string pill = 2;
+    string body = 3;
+    string image_link = 4;
+    string image_link_light_theme = 5;
+    optional LocalizedString header_localized = 6;
+    optional LocalizedString pill_localized = 7;
+    optional LocalizedString body_localized = 8;
+    optional HelpArticle help_article = 9;
   }
 
   message AnnouncementModalVariant1Properties {
@@ -81,7 +81,6 @@ message PremiumMarketingComponentProperties {
     string subheader = 2;
     string video_link = 3;
     string help_article_id = 4;
-    repeated FeatureCard feature_cards = 5;
     optional CTAButton button = 6;
     string hero_art_video_link_light_theme = 8;
     string hero_art_image_link_dark_theme = 9;
@@ -96,6 +95,7 @@ message PremiumMarketingComponentProperties {
     optional LocalizedString modal_top_pill_localized = 21;
     string dismiss_key = 7;
     string body = 12;
+    repeated FeatureCard feature_cards = 5;
   }
 
   message ThemeAwareAsset {
@@ -727,6 +727,8 @@ message PremiumMarketingComponentProperties {
     DISMISSIBLE_CONTENT_HOLIDAY_COACHMARK_WINTER_2026 = 912;
     DISMISSIBLE_CONTENT_BUILD_A_BEAR_RELAUNCH_COACHMARK = 913;
     DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER = 914;
+    DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK = 915;
+    DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN = 916;
   }
 
   message MobileBottomSheet {

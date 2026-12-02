@@ -665,6 +665,8 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_HOLIDAY_COACHMARK_WINTER_2026: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 912
         DISMISSIBLE_CONTENT_BUILD_A_BEAR_RELAUNCH_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 913
         DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 914
+        DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 915
+        DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 916
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1226,6 +1228,8 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_HOLIDAY_COACHMARK_WINTER_2026: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 912
     DISMISSIBLE_CONTENT_BUILD_A_BEAR_RELAUNCH_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 913
     DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 914
+    DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 915
+    DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 916
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)
@@ -1370,92 +1374,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         _ClearFieldArgType: _TypeAlias = _typing.Literal["default", b"default", "localizations", b"localizations"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         def WhichOneof(self, oneof_group: _Never) -> None: ...
-
-    @_typing.final
-    class HelpArticle(_message.Message):
-        DESCRIPTOR: _descriptor.Descriptor
-
-        ID_FIELD_NUMBER: _builtins.int
-        LINK_TEXT_FIELD_NUMBER: _builtins.int
-        LINK_TEXT_LOCALIZED_FIELD_NUMBER: _builtins.int
-        id: _builtins.str
-        link_text: _builtins.str
-        @_builtins.property
-        def link_text_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
-        def __init__(
-            self,
-            *,
-            id: _builtins.str = ...,
-            link_text: _builtins.str = ...,
-            link_text_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
-        ) -> None: ...
-        _HasFieldArgType: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized", "link_text_localized", b"link_text_localized"]  # noqa: Y015
-        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized", "id", b"id", "link_text", b"link_text", "link_text_localized", b"link_text_localized"]  # noqa: Y015
-        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
-        _WhichOneofReturnType__link_text_localized: _TypeAlias = _typing.Literal["link_text_localized"]  # noqa: Y015
-        _WhichOneofArgType__link_text_localized: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized"]  # noqa: Y015
-        def WhichOneof(self, oneof_group: _WhichOneofArgType__link_text_localized) -> _WhichOneofReturnType__link_text_localized | None: ...
-
-    @_typing.final
-    class FeatureCard(_message.Message):
-        DESCRIPTOR: _descriptor.Descriptor
-
-        HEADER_FIELD_NUMBER: _builtins.int
-        PILL_FIELD_NUMBER: _builtins.int
-        BODY_FIELD_NUMBER: _builtins.int
-        IMAGE_LINK_FIELD_NUMBER: _builtins.int
-        IMAGE_LINK_LIGHT_THEME_FIELD_NUMBER: _builtins.int
-        HEADER_LOCALIZED_FIELD_NUMBER: _builtins.int
-        PILL_LOCALIZED_FIELD_NUMBER: _builtins.int
-        BODY_LOCALIZED_FIELD_NUMBER: _builtins.int
-        HELP_ARTICLE_FIELD_NUMBER: _builtins.int
-        header: _builtins.str
-        pill: _builtins.str
-        body: _builtins.str
-        image_link: _builtins.str
-        image_link_light_theme: _builtins.str
-        @_builtins.property
-        def header_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
-        @_builtins.property
-        def pill_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
-        @_builtins.property
-        def body_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
-        @_builtins.property
-        def help_article(self) -> Global___PremiumMarketingComponentProperties.HelpArticle: ...
-        def __init__(
-            self,
-            *,
-            header: _builtins.str = ...,
-            pill: _builtins.str = ...,
-            body: _builtins.str = ...,
-            image_link: _builtins.str = ...,
-            image_link_light_theme: _builtins.str = ...,
-            header_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
-            pill_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
-            body_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
-            help_article: Global___PremiumMarketingComponentProperties.HelpArticle | None = ...,
-        ) -> None: ...
-        _HasFieldArgType: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized", "_header_localized", b"_header_localized", "_help_article", b"_help_article", "_pill_localized", b"_pill_localized", "body_localized", b"body_localized", "header_localized", b"header_localized", "help_article", b"help_article", "pill_localized", b"pill_localized"]  # noqa: Y015
-        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized", "_header_localized", b"_header_localized", "_help_article", b"_help_article", "_pill_localized", b"_pill_localized", "body", b"body", "body_localized", b"body_localized", "header", b"header", "header_localized", b"header_localized", "help_article", b"help_article", "image_link", b"image_link", "image_link_light_theme", b"image_link_light_theme", "pill", b"pill", "pill_localized", b"pill_localized"]  # noqa: Y015
-        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
-        _WhichOneofReturnType__body_localized: _TypeAlias = _typing.Literal["body_localized"]  # noqa: Y015
-        _WhichOneofArgType__body_localized: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized"]  # noqa: Y015
-        _WhichOneofReturnType__header_localized: _TypeAlias = _typing.Literal["header_localized"]  # noqa: Y015
-        _WhichOneofArgType__header_localized: _TypeAlias = _typing.Literal["_header_localized", b"_header_localized"]  # noqa: Y015
-        _WhichOneofReturnType__help_article: _TypeAlias = _typing.Literal["help_article"]  # noqa: Y015
-        _WhichOneofArgType__help_article: _TypeAlias = _typing.Literal["_help_article", b"_help_article"]  # noqa: Y015
-        _WhichOneofReturnType__pill_localized: _TypeAlias = _typing.Literal["pill_localized"]  # noqa: Y015
-        _WhichOneofArgType__pill_localized: _TypeAlias = _typing.Literal["_pill_localized", b"_pill_localized"]  # noqa: Y015
-        @_typing.overload
-        def WhichOneof(self, oneof_group: _WhichOneofArgType__body_localized) -> _WhichOneofReturnType__body_localized | None: ...
-        @_typing.overload
-        def WhichOneof(self, oneof_group: _WhichOneofArgType__header_localized) -> _WhichOneofReturnType__header_localized | None: ...
-        @_typing.overload
-        def WhichOneof(self, oneof_group: _WhichOneofArgType__help_article) -> _WhichOneofReturnType__help_article | None: ...
-        @_typing.overload
-        def WhichOneof(self, oneof_group: _WhichOneofArgType__pill_localized) -> _WhichOneofReturnType__pill_localized | None: ...
 
     @_typing.final
     class CTAButton(_message.Message):
@@ -1616,6 +1534,32 @@ class PremiumMarketingComponentProperties(_message.Message):
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 
     @_typing.final
+    class HelpArticle(_message.Message):
+        DESCRIPTOR: _descriptor.Descriptor
+
+        ID_FIELD_NUMBER: _builtins.int
+        LINK_TEXT_FIELD_NUMBER: _builtins.int
+        LINK_TEXT_LOCALIZED_FIELD_NUMBER: _builtins.int
+        id: _builtins.str
+        link_text: _builtins.str
+        @_builtins.property
+        def link_text_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
+        def __init__(
+            self,
+            *,
+            id: _builtins.str = ...,
+            link_text: _builtins.str = ...,
+            link_text_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
+        ) -> None: ...
+        _HasFieldArgType: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized", "link_text_localized", b"link_text_localized"]  # noqa: Y015
+        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized", "id", b"id", "link_text", b"link_text", "link_text_localized", b"link_text_localized"]  # noqa: Y015
+        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
+        _WhichOneofReturnType__link_text_localized: _TypeAlias = _typing.Literal["link_text_localized"]  # noqa: Y015
+        _WhichOneofArgType__link_text_localized: _TypeAlias = _typing.Literal["_link_text_localized", b"_link_text_localized"]  # noqa: Y015
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__link_text_localized) -> _WhichOneofReturnType__link_text_localized | None: ...
+
+    @_typing.final
     class Disclaimer(_message.Message):
         DESCRIPTOR: _descriptor.Descriptor
 
@@ -1648,6 +1592,66 @@ class PremiumMarketingComponentProperties(_message.Message):
         def WhichOneof(self, oneof_group: _WhichOneofArgType__disclaimer_text_localized) -> _WhichOneofReturnType__disclaimer_text_localized | None: ...
 
     @_typing.final
+    class FeatureCard(_message.Message):
+        DESCRIPTOR: _descriptor.Descriptor
+
+        HEADER_FIELD_NUMBER: _builtins.int
+        PILL_FIELD_NUMBER: _builtins.int
+        BODY_FIELD_NUMBER: _builtins.int
+        IMAGE_LINK_FIELD_NUMBER: _builtins.int
+        IMAGE_LINK_LIGHT_THEME_FIELD_NUMBER: _builtins.int
+        HEADER_LOCALIZED_FIELD_NUMBER: _builtins.int
+        PILL_LOCALIZED_FIELD_NUMBER: _builtins.int
+        BODY_LOCALIZED_FIELD_NUMBER: _builtins.int
+        HELP_ARTICLE_FIELD_NUMBER: _builtins.int
+        header: _builtins.str
+        pill: _builtins.str
+        body: _builtins.str
+        image_link: _builtins.str
+        image_link_light_theme: _builtins.str
+        @_builtins.property
+        def header_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
+        @_builtins.property
+        def pill_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
+        @_builtins.property
+        def body_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
+        @_builtins.property
+        def help_article(self) -> Global___PremiumMarketingComponentProperties.HelpArticle: ...
+        def __init__(
+            self,
+            *,
+            header: _builtins.str = ...,
+            pill: _builtins.str = ...,
+            body: _builtins.str = ...,
+            image_link: _builtins.str = ...,
+            image_link_light_theme: _builtins.str = ...,
+            header_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
+            pill_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
+            body_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
+            help_article: Global___PremiumMarketingComponentProperties.HelpArticle | None = ...,
+        ) -> None: ...
+        _HasFieldArgType: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized", "_header_localized", b"_header_localized", "_help_article", b"_help_article", "_pill_localized", b"_pill_localized", "body_localized", b"body_localized", "header_localized", b"header_localized", "help_article", b"help_article", "pill_localized", b"pill_localized"]  # noqa: Y015
+        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized", "_header_localized", b"_header_localized", "_help_article", b"_help_article", "_pill_localized", b"_pill_localized", "body", b"body", "body_localized", b"body_localized", "header", b"header", "header_localized", b"header_localized", "help_article", b"help_article", "image_link", b"image_link", "image_link_light_theme", b"image_link_light_theme", "pill", b"pill", "pill_localized", b"pill_localized"]  # noqa: Y015
+        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
+        _WhichOneofReturnType__body_localized: _TypeAlias = _typing.Literal["body_localized"]  # noqa: Y015
+        _WhichOneofArgType__body_localized: _TypeAlias = _typing.Literal["_body_localized", b"_body_localized"]  # noqa: Y015
+        _WhichOneofReturnType__header_localized: _TypeAlias = _typing.Literal["header_localized"]  # noqa: Y015
+        _WhichOneofArgType__header_localized: _TypeAlias = _typing.Literal["_header_localized", b"_header_localized"]  # noqa: Y015
+        _WhichOneofReturnType__help_article: _TypeAlias = _typing.Literal["help_article"]  # noqa: Y015
+        _WhichOneofArgType__help_article: _TypeAlias = _typing.Literal["_help_article", b"_help_article"]  # noqa: Y015
+        _WhichOneofReturnType__pill_localized: _TypeAlias = _typing.Literal["pill_localized"]  # noqa: Y015
+        _WhichOneofArgType__pill_localized: _TypeAlias = _typing.Literal["_pill_localized", b"_pill_localized"]  # noqa: Y015
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__body_localized) -> _WhichOneofReturnType__body_localized | None: ...
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__header_localized) -> _WhichOneofReturnType__header_localized | None: ...
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__help_article) -> _WhichOneofReturnType__help_article | None: ...
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__pill_localized) -> _WhichOneofReturnType__pill_localized | None: ...
+
+    @_typing.final
     class AnnouncementModalVariant1Properties(_message.Message):
         DESCRIPTOR: _descriptor.Descriptor
 
@@ -1655,7 +1659,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         SUBHEADER_FIELD_NUMBER: _builtins.int
         VIDEO_LINK_FIELD_NUMBER: _builtins.int
         HELP_ARTICLE_ID_FIELD_NUMBER: _builtins.int
-        FEATURE_CARDS_FIELD_NUMBER: _builtins.int
         BUTTON_FIELD_NUMBER: _builtins.int
         HERO_ART_VIDEO_LINK_LIGHT_THEME_FIELD_NUMBER: _builtins.int
         HERO_ART_IMAGE_LINK_DARK_THEME_FIELD_NUMBER: _builtins.int
@@ -1670,6 +1673,7 @@ class PremiumMarketingComponentProperties(_message.Message):
         MODAL_TOP_PILL_LOCALIZED_FIELD_NUMBER: _builtins.int
         DISMISS_KEY_FIELD_NUMBER: _builtins.int
         BODY_FIELD_NUMBER: _builtins.int
+        FEATURE_CARDS_FIELD_NUMBER: _builtins.int
         header: _builtins.str
         subheader: _builtins.str
         video_link: _builtins.str
@@ -1680,8 +1684,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         modal_top_pill: _builtins.str
         dismiss_key: _builtins.str
         body: _builtins.str
-        @_builtins.property
-        def feature_cards(self) -> _containers.RepeatedCompositeFieldContainer[Global___PremiumMarketingComponentProperties.FeatureCard]: ...
         @_builtins.property
         def button(self) -> Global___PremiumMarketingComponentProperties.CTAButton: ...
         @_builtins.property
@@ -1698,6 +1700,8 @@ class PremiumMarketingComponentProperties(_message.Message):
         def subheader_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
         @_builtins.property
         def modal_top_pill_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
+        @_builtins.property
+        def feature_cards(self) -> _containers.RepeatedCompositeFieldContainer[Global___PremiumMarketingComponentProperties.FeatureCard]: ...
         def __init__(
             self,
             *,
@@ -1705,7 +1709,6 @@ class PremiumMarketingComponentProperties(_message.Message):
             subheader: _builtins.str = ...,
             video_link: _builtins.str = ...,
             help_article_id: _builtins.str = ...,
-            feature_cards: _abc.Iterable[Global___PremiumMarketingComponentProperties.FeatureCard] | None = ...,
             button: Global___PremiumMarketingComponentProperties.CTAButton | None = ...,
             hero_art_video_link_light_theme: _builtins.str = ...,
             hero_art_image_link_dark_theme: _builtins.str = ...,
@@ -1720,6 +1723,7 @@ class PremiumMarketingComponentProperties(_message.Message):
             modal_top_pill_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
             dismiss_key: _builtins.str = ...,
             body: _builtins.str = ...,
+            feature_cards: _abc.Iterable[Global___PremiumMarketingComponentProperties.FeatureCard] | None = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _typing.Literal["_button", b"_button", "_disclaimer", b"_disclaimer", "_header_localized", b"_header_localized", "_help_article", b"_help_article", "_modal_top_pill_localized", b"_modal_top_pill_localized", "_storage", b"_storage", "_subheader_localized", b"_subheader_localized", "button", b"button", "disclaimer", b"disclaimer", "header_localized", b"header_localized", "help_article", b"help_article", "modal_top_pill_localized", b"modal_top_pill_localized", "storage", b"storage", "subheader_localized", b"subheader_localized"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
