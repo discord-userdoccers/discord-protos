@@ -550,6 +550,7 @@ message PreloadedUserSettings {
     SafetySettingsPresetType safety_settings_preset = 1;
     bool ignore_profile_speedbump_disabled = 2;
     optional SpendingLimitSettings spending_limit_settings = 3;
+    optional google.protobuf.BoolValue subscription_purchases_allowed = 4;
   }
 
   message ICYMISettings {

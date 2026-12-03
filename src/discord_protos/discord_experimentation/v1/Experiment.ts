@@ -1254,6 +1254,10 @@ export interface Experiment_HoldoutScope {
      * @generated from protobuf field: int32 fiscal_year = 3
      */
     fiscalYear: number;
+    /**
+     * @generated from protobuf field: discord_protos.discord_experimentation.v1.Experiment.ReadoutFrequency readout_frequency = 4
+     */
+    readoutFrequency: Experiment_ReadoutFrequency;
 }
 /**
  * @generated from protobuf message discord_protos.discord_experimentation.v1.Experiment.ChangeSource
@@ -1684,6 +1688,19 @@ export enum Experiment_FiscalPeriod {
      * @generated from protobuf enum value: FISCAL_PERIOD_H2 = 2;
      */
     H2 = 2
+}
+/**
+ * @generated from protobuf enum discord_protos.discord_experimentation.v1.Experiment.ReadoutFrequency
+ */
+export enum Experiment_ReadoutFrequency {
+    /**
+     * @generated from protobuf enum value: READOUT_FREQUENCY_OFF = 0;
+     */
+    OFF = 0,
+    /**
+     * @generated from protobuf enum value: READOUT_FREQUENCY_MONTHLY = 1;
+     */
+    MONTHLY = 1
 }
 /**
  * @generated from protobuf enum discord_protos.discord_experimentation.v1.Experiment.Kind
@@ -5840,7 +5857,8 @@ class Experiment_HoldoutScope$Type extends MessageType<Experiment_HoldoutScope> 
         super("discord_protos.discord_experimentation.v1.Experiment.HoldoutScope", [
             { no: 1, name: "level", kind: "enum", T: () => ["discord_protos.discord_experimentation.v1.Experiment.Level", Experiment_Level, "LEVEL_"] },
             { no: 2, name: "fiscal_period", kind: "enum", T: () => ["discord_protos.discord_experimentation.v1.Experiment.FiscalPeriod", Experiment_FiscalPeriod, "FISCAL_PERIOD_"] },
-            { no: 3, name: "fiscal_year", kind: "scalar", T: 5 /*ScalarType.INT32*/ }
+            { no: 3, name: "fiscal_year", kind: "scalar", T: 5 /*ScalarType.INT32*/ },
+            { no: 4, name: "readout_frequency", kind: "enum", T: () => ["discord_protos.discord_experimentation.v1.Experiment.ReadoutFrequency", Experiment_ReadoutFrequency, "READOUT_FREQUENCY_"] }
         ]);
     }
     create(value?: PartialMessage<Experiment_HoldoutScope>): Experiment_HoldoutScope {
@@ -5848,6 +5866,7 @@ class Experiment_HoldoutScope$Type extends MessageType<Experiment_HoldoutScope> 
         message.level = 0;
         message.fiscalPeriod = 0;
         message.fiscalYear = 0;
+        message.readoutFrequency = 0;
         if (value !== undefined)
             reflectionMergePartial<Experiment_HoldoutScope>(this, message, value);
         return message;
@@ -5865,6 +5884,9 @@ class Experiment_HoldoutScope$Type extends MessageType<Experiment_HoldoutScope> 
                     break;
                 case /* int32 fiscal_year */ 3:
                     message.fiscalYear = reader.int32();
+                    break;
+                case /* discord_protos.discord_experimentation.v1.Experiment.ReadoutFrequency readout_frequency */ 4:
+                    message.readoutFrequency = reader.int32();
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -5887,6 +5909,9 @@ class Experiment_HoldoutScope$Type extends MessageType<Experiment_HoldoutScope> 
         /* int32 fiscal_year = 3; */
         if (message.fiscalYear !== 0)
             writer.tag(3, WireType.Varint).int32(message.fiscalYear);
+        /* discord_protos.discord_experimentation.v1.Experiment.ReadoutFrequency readout_frequency = 4; */
+        if (message.readoutFrequency !== 0)
+            writer.tag(4, WireType.Varint).int32(message.readoutFrequency);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

@@ -375,6 +375,19 @@ class Experiment(_message.Message):
     FISCAL_PERIOD_H1: Experiment.FiscalPeriod.ValueType  # 1
     FISCAL_PERIOD_H2: Experiment.FiscalPeriod.ValueType  # 2
 
+    class _ReadoutFrequency:
+        ValueType = _typing.NewType("ValueType", _builtins.int)
+        V: _TypeAlias = ValueType  # noqa: Y015
+
+    class _ReadoutFrequencyEnumTypeWrapper(_enum_type_wrapper._EnumTypeWrapper[Experiment._ReadoutFrequency.ValueType], _builtins.type):
+        DESCRIPTOR: _descriptor.EnumDescriptor
+        READOUT_FREQUENCY_OFF: Experiment._ReadoutFrequency.ValueType  # 0
+        READOUT_FREQUENCY_MONTHLY: Experiment._ReadoutFrequency.ValueType  # 1
+
+    class ReadoutFrequency(_ReadoutFrequency, metaclass=_ReadoutFrequencyEnumTypeWrapper): ...
+    READOUT_FREQUENCY_OFF: Experiment.ReadoutFrequency.ValueType  # 0
+    READOUT_FREQUENCY_MONTHLY: Experiment.ReadoutFrequency.ValueType  # 1
+
     class _Kind:
         ValueType = _typing.NewType("ValueType", _builtins.int)
         V: _TypeAlias = ValueType  # noqa: Y015
@@ -1925,19 +1938,22 @@ class Experiment(_message.Message):
         LEVEL_FIELD_NUMBER: _builtins.int
         FISCAL_PERIOD_FIELD_NUMBER: _builtins.int
         FISCAL_YEAR_FIELD_NUMBER: _builtins.int
+        READOUT_FREQUENCY_FIELD_NUMBER: _builtins.int
         level: Global___Experiment.Level.ValueType
         fiscal_period: Global___Experiment.FiscalPeriod.ValueType
         fiscal_year: _builtins.int
+        readout_frequency: Global___Experiment.ReadoutFrequency.ValueType
         def __init__(
             self,
             *,
             level: Global___Experiment.Level.ValueType = ...,
             fiscal_period: Global___Experiment.FiscalPeriod.ValueType = ...,
             fiscal_year: _builtins.int = ...,
+            readout_frequency: Global___Experiment.ReadoutFrequency.ValueType = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["fiscal_period", b"fiscal_period", "fiscal_year", b"fiscal_year", "level", b"level"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["fiscal_period", b"fiscal_period", "fiscal_year", b"fiscal_year", "level", b"level", "readout_frequency", b"readout_frequency"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 

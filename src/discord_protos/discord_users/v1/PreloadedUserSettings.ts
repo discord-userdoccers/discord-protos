@@ -1405,6 +1405,10 @@ export interface PreloadedUserSettings_SafetySettings {
      * @generated from protobuf field: optional discord_protos.discord_users.v1.PreloadedUserSettings.SpendingLimitSettings spending_limit_settings = 3
      */
     spendingLimitSettings?: PreloadedUserSettings_SpendingLimitSettings;
+    /**
+     * @generated from protobuf field: optional google.protobuf.BoolValue subscription_purchases_allowed = 4
+     */
+    subscriptionPurchasesAllowed?: BoolValue;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.ICYMISettings
@@ -6039,7 +6043,8 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
         super("discord_protos.discord_users.v1.PreloadedUserSettings.SafetySettings", [
             { no: 1, name: "safety_settings_preset", kind: "enum", T: () => ["discord_protos.discord_users.v1.PreloadedUserSettings.SafetySettingsPresetType", PreloadedUserSettings_SafetySettingsPresetType, "SAFETY_SETTINGS_PRESET_TYPE_"] },
             { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 /*ScalarType.BOOL*/ },
-            { no: 3, name: "spending_limit_settings", kind: "message", T: () => PreloadedUserSettings_SpendingLimitSettings }
+            { no: 3, name: "spending_limit_settings", kind: "message", T: () => PreloadedUserSettings_SpendingLimitSettings },
+            { no: 4, name: "subscription_purchases_allowed", kind: "message", T: () => BoolValue }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings_SafetySettings>): PreloadedUserSettings_SafetySettings {
@@ -6064,6 +6069,9 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
                 case /* optional discord_protos.discord_users.v1.PreloadedUserSettings.SpendingLimitSettings spending_limit_settings */ 3:
                     message.spendingLimitSettings = PreloadedUserSettings_SpendingLimitSettings.internalBinaryRead(reader, reader.uint32(), options, message.spendingLimitSettings);
                     break;
+                case /* optional google.protobuf.BoolValue subscription_purchases_allowed */ 4:
+                    message.subscriptionPurchasesAllowed = BoolValue.internalBinaryRead(reader, reader.uint32(), options, message.subscriptionPurchasesAllowed);
+                    break;
                 default:
                     let u = options.readUnknownField;
                     if (u === "throw")
@@ -6085,6 +6093,9 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
         /* optional discord_protos.discord_users.v1.PreloadedUserSettings.SpendingLimitSettings spending_limit_settings = 3; */
         if (message.spendingLimitSettings)
             PreloadedUserSettings_SpendingLimitSettings.internalBinaryWrite(message.spendingLimitSettings, writer.tag(3, WireType.LengthDelimited).fork(), options).join();
+        /* optional google.protobuf.BoolValue subscription_purchases_allowed = 4; */
+        if (message.subscriptionPurchasesAllowed)
+            BoolValue.internalBinaryWrite(message.subscriptionPurchasesAllowed, writer.tag(4, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

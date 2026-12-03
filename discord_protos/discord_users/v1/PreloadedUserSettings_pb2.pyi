@@ -2614,24 +2614,33 @@ class PreloadedUserSettings(_message.Message):
         SAFETY_SETTINGS_PRESET_FIELD_NUMBER: _builtins.int
         IGNORE_PROFILE_SPEEDBUMP_DISABLED_FIELD_NUMBER: _builtins.int
         SPENDING_LIMIT_SETTINGS_FIELD_NUMBER: _builtins.int
+        SUBSCRIPTION_PURCHASES_ALLOWED_FIELD_NUMBER: _builtins.int
         safety_settings_preset: Global___PreloadedUserSettings.SafetySettingsPresetType.ValueType
         ignore_profile_speedbump_disabled: _builtins.bool
         @_builtins.property
         def spending_limit_settings(self) -> Global___PreloadedUserSettings.SpendingLimitSettings: ...
+        @_builtins.property
+        def subscription_purchases_allowed(self) -> _wrappers_pb2.BoolValue: ...
         def __init__(
             self,
             *,
             safety_settings_preset: Global___PreloadedUserSettings.SafetySettingsPresetType.ValueType = ...,
             ignore_profile_speedbump_disabled: _builtins.bool = ...,
             spending_limit_settings: Global___PreloadedUserSettings.SpendingLimitSettings | None = ...,
+            subscription_purchases_allowed: _wrappers_pb2.BoolValue | None = ...,
         ) -> None: ...
-        _HasFieldArgType: _TypeAlias = _typing.Literal["_spending_limit_settings", b"_spending_limit_settings", "spending_limit_settings", b"spending_limit_settings"]  # noqa: Y015
+        _HasFieldArgType: _TypeAlias = _typing.Literal["_spending_limit_settings", b"_spending_limit_settings", "_subscription_purchases_allowed", b"_subscription_purchases_allowed", "spending_limit_settings", b"spending_limit_settings", "subscription_purchases_allowed", b"subscription_purchases_allowed"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_spending_limit_settings", b"_spending_limit_settings", "ignore_profile_speedbump_disabled", b"ignore_profile_speedbump_disabled", "safety_settings_preset", b"safety_settings_preset", "spending_limit_settings", b"spending_limit_settings"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_spending_limit_settings", b"_spending_limit_settings", "_subscription_purchases_allowed", b"_subscription_purchases_allowed", "ignore_profile_speedbump_disabled", b"ignore_profile_speedbump_disabled", "safety_settings_preset", b"safety_settings_preset", "spending_limit_settings", b"spending_limit_settings", "subscription_purchases_allowed", b"subscription_purchases_allowed"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         _WhichOneofReturnType__spending_limit_settings: _TypeAlias = _typing.Literal["spending_limit_settings"]  # noqa: Y015
         _WhichOneofArgType__spending_limit_settings: _TypeAlias = _typing.Literal["_spending_limit_settings", b"_spending_limit_settings"]  # noqa: Y015
+        _WhichOneofReturnType__subscription_purchases_allowed: _TypeAlias = _typing.Literal["subscription_purchases_allowed"]  # noqa: Y015
+        _WhichOneofArgType__subscription_purchases_allowed: _TypeAlias = _typing.Literal["_subscription_purchases_allowed", b"_subscription_purchases_allowed"]  # noqa: Y015
+        @_typing.overload
         def WhichOneof(self, oneof_group: _WhichOneofArgType__spending_limit_settings) -> _WhichOneofReturnType__spending_limit_settings | None: ...
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__subscription_purchases_allowed) -> _WhichOneofReturnType__subscription_purchases_allowed | None: ...
 
     @_typing.final
     class ICYMISettings(_message.Message):

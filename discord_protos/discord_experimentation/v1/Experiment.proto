@@ -532,10 +532,16 @@ message Experiment {
     FISCAL_PERIOD_H2 = 2;
   }
 
+  enum ReadoutFrequency {
+    READOUT_FREQUENCY_OFF = 0;
+    READOUT_FREQUENCY_MONTHLY = 1;
+  }
+
   message HoldoutScope {
     Level level = 1;
     FiscalPeriod fiscal_period = 2;
     int32 fiscal_year = 3;
+    ReadoutFrequency readout_frequency = 4;
   }
 
   enum Kind {

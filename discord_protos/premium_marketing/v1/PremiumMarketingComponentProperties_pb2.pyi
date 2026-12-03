@@ -667,6 +667,9 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 914
         DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 915
         DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 916
+        DISMISSIBLE_CONTENT_ECLAIR_ANNOUNCEMENT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 917
+        DISMISSIBLE_CONTENT_ECLAIR_UPSELL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 918
+        DISMISSIBLE_CONTENT_STREAM_DRAWING_VIEWER_EDUCATION_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 919
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1230,6 +1233,9 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_CHANNEL_TABS_UPSELL_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 914
     DISMISSIBLE_CONTENT_PLAYABLE_INTRO_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 915
     DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 916
+    DISMISSIBLE_CONTENT_ECLAIR_ANNOUNCEMENT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 917
+    DISMISSIBLE_CONTENT_ECLAIR_UPSELL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 918
+    DISMISSIBLE_CONTENT_STREAM_DRAWING_VIEWER_EDUCATION_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 919
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)

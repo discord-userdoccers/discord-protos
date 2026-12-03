@@ -4198,7 +4198,19 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GAME_EXIT_PROMO_CAMPAIGN = 916;
      */
-    GAME_EXIT_PROMO_CAMPAIGN = 916
+    GAME_EXIT_PROMO_CAMPAIGN = 916,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_ECLAIR_ANNOUNCEMENT = 917;
+     */
+    ECLAIR_ANNOUNCEMENT = 917,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_ECLAIR_UPSELL = 918;
+     */
+    ECLAIR_UPSELL = 918,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_STREAM_DRAWING_VIEWER_EDUCATION_POPOVER = 919;
+     */
+    STREAM_DRAWING_VIEWER_EDUCATION_POPOVER = 919
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
