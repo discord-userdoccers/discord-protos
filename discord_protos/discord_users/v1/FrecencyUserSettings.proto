@@ -21,11 +21,19 @@ message FrecencyUserSettings {
     uint32 width = 3;
     uint32 height = 4;
     uint32 order = 5;
+    repeated string category_ids = 6 [packed = false];
+  }
+
+  message GIFCategory {
+    string id = 1;
+    string name = 2;
+    uint32 order = 3;
   }
 
   message FavoriteGIFs {
     map<string, FavoriteGIF> gifs = 1;
     bool hide_tooltip = 2;
+    repeated GIFCategory categories = 3;
   }
 
   message FavoriteStickers {

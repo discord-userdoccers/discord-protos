@@ -231,11 +231,13 @@ class Experiment(_message.Message):
         CUSTOM_UNIT_PREFIX_UNSPECIFIED: Experiment._CustomUnitPrefix.ValueType  # 0
         CUSTOM_UNIT_PREFIX_SEO_URL_SLUG: Experiment._CustomUnitPrefix.ValueType  # 1
         CUSTOM_UNIT_PREFIX_CAP_CONVERSATION: Experiment._CustomUnitPrefix.ValueType  # 2
+        CUSTOM_UNIT_PREFIX_CAP_SCHEDULE: Experiment._CustomUnitPrefix.ValueType  # 3
 
     class CustomUnitPrefix(_CustomUnitPrefix, metaclass=_CustomUnitPrefixEnumTypeWrapper): ...
     CUSTOM_UNIT_PREFIX_UNSPECIFIED: Experiment.CustomUnitPrefix.ValueType  # 0
     CUSTOM_UNIT_PREFIX_SEO_URL_SLUG: Experiment.CustomUnitPrefix.ValueType  # 1
     CUSTOM_UNIT_PREFIX_CAP_CONVERSATION: Experiment.CustomUnitPrefix.ValueType  # 2
+    CUSTOM_UNIT_PREFIX_CAP_SCHEDULE: Experiment.CustomUnitPrefix.ValueType  # 3
 
     class _ExposurePointId:
         ValueType = _typing.NewType("ValueType", _builtins.int)

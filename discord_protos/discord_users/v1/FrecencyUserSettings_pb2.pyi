@@ -70,11 +70,14 @@ class FrecencyUserSettings(_message.Message):
         WIDTH_FIELD_NUMBER: _builtins.int
         HEIGHT_FIELD_NUMBER: _builtins.int
         ORDER_FIELD_NUMBER: _builtins.int
+        CATEGORY_IDS_FIELD_NUMBER: _builtins.int
         format: Global___FrecencyUserSettings.GIFType.ValueType
         src: _builtins.str
         width: _builtins.int
         height: _builtins.int
         order: _builtins.int
+        @_builtins.property
+        def category_ids(self) -> _containers.RepeatedScalarFieldContainer[_builtins.str]: ...
         def __init__(
             self,
             *,
@@ -83,10 +86,34 @@ class FrecencyUserSettings(_message.Message):
             width: _builtins.int = ...,
             height: _builtins.int = ...,
             order: _builtins.int = ...,
+            category_ids: _abc.Iterable[_builtins.str] | None = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["format", b"format", "height", b"height", "order", b"order", "src", b"src", "width", b"width"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["category_ids", b"category_ids", "format", b"format", "height", b"height", "order", b"order", "src", b"src", "width", b"width"]  # noqa: Y015
+        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
+        def WhichOneof(self, oneof_group: _Never) -> None: ...
+
+    @_typing.final
+    class GIFCategory(_message.Message):
+        DESCRIPTOR: _descriptor.Descriptor
+
+        ID_FIELD_NUMBER: _builtins.int
+        NAME_FIELD_NUMBER: _builtins.int
+        ORDER_FIELD_NUMBER: _builtins.int
+        id: _builtins.str
+        name: _builtins.str
+        order: _builtins.int
+        def __init__(
+            self,
+            *,
+            id: _builtins.str = ...,
+            name: _builtins.str = ...,
+            order: _builtins.int = ...,
+        ) -> None: ...
+        _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
+        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["id", b"id", "name", b"name", "order", b"order"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 
@@ -117,18 +144,22 @@ class FrecencyUserSettings(_message.Message):
 
         GIFS_FIELD_NUMBER: _builtins.int
         HIDE_TOOLTIP_FIELD_NUMBER: _builtins.int
+        CATEGORIES_FIELD_NUMBER: _builtins.int
         hide_tooltip: _builtins.bool
         @_builtins.property
         def gifs(self) -> _containers.MessageMap[_builtins.str, Global___FrecencyUserSettings.FavoriteGIF]: ...
+        @_builtins.property
+        def categories(self) -> _containers.RepeatedCompositeFieldContainer[Global___FrecencyUserSettings.GIFCategory]: ...
         def __init__(
             self,
             *,
             gifs: _abc.Mapping[_builtins.str, Global___FrecencyUserSettings.FavoriteGIF] | None = ...,
             hide_tooltip: _builtins.bool = ...,
+            categories: _abc.Iterable[Global___FrecencyUserSettings.GIFCategory] | None = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["gifs", b"gifs", "hide_tooltip", b"hide_tooltip"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["categories", b"categories", "gifs", b"gifs", "hide_tooltip", b"hide_tooltip"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 

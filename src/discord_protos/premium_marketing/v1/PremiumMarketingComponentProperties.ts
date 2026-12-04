@@ -4210,7 +4210,11 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_STREAM_DRAWING_VIEWER_EDUCATION_POPOVER = 919;
      */
-    STREAM_DRAWING_VIEWER_EDUCATION_POPOVER = 919
+    STREAM_DRAWING_VIEWER_EDUCATION_POPOVER = 919,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_STREAM_DRAWING_STREAMER_EDUCATION_POPOVER = 920;
+     */
+    STREAM_DRAWING_STREAMER_EDUCATION_POPOVER = 920
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant

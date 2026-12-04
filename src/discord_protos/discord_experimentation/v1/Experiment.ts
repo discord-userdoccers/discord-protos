@@ -1515,7 +1515,11 @@ export enum Experiment_CustomUnitPrefix {
     /**
      * @generated from protobuf enum value: CUSTOM_UNIT_PREFIX_CAP_CONVERSATION = 2;
      */
-    CAP_CONVERSATION = 2
+    CAP_CONVERSATION = 2,
+    /**
+     * @generated from protobuf enum value: CUSTOM_UNIT_PREFIX_CAP_SCHEDULE = 3;
+     */
+    CAP_SCHEDULE = 3
 }
 /**
  * @generated from protobuf enum discord_protos.discord_experimentation.v1.Experiment.ExposurePointId

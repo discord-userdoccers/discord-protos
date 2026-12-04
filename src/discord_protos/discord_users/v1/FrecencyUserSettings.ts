@@ -112,6 +112,27 @@ export interface FrecencyUserSettings_FavoriteGIF {
      * @generated from protobuf field: uint32 order = 5
      */
     order: number;
+    /**
+     * @generated from protobuf field: repeated string category_ids = 6 [packed = false]
+     */
+    categoryIds: string[];
+}
+/**
+ * @generated from protobuf message discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory
+ */
+export interface FrecencyUserSettings_GIFCategory {
+    /**
+     * @generated from protobuf field: string id = 1
+     */
+    id: string;
+    /**
+     * @generated from protobuf field: string name = 2
+     */
+    name: string;
+    /**
+     * @generated from protobuf field: uint32 order = 3
+     */
+    order: number;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.FrecencyUserSettings.FavoriteGIFs
@@ -127,6 +148,10 @@ export interface FrecencyUserSettings_FavoriteGIFs {
      * @generated from protobuf field: bool hide_tooltip = 2
      */
     hideTooltip: boolean;
+    /**
+     * @generated from protobuf field: repeated discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory categories = 3
+     */
+    categories: FrecencyUserSettings_GIFCategory[];
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.FrecencyUserSettings.FavoriteStickers
@@ -491,7 +516,8 @@ class FrecencyUserSettings_FavoriteGIF$Type extends MessageType<FrecencyUserSett
             { no: 2, name: "src", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
             { no: 3, name: "width", kind: "scalar", T: 13 /*ScalarType.UINT32*/ },
             { no: 4, name: "height", kind: "scalar", T: 13 /*ScalarType.UINT32*/ },
-            { no: 5, name: "order", kind: "scalar", T: 13 /*ScalarType.UINT32*/ }
+            { no: 5, name: "order", kind: "scalar", T: 13 /*ScalarType.UINT32*/ },
+            { no: 6, name: "category_ids", kind: "scalar", repeat: 2 /*RepeatType.UNPACKED*/, T: 9 /*ScalarType.STRING*/ }
         ]);
     }
     create(value?: PartialMessage<FrecencyUserSettings_FavoriteGIF>): FrecencyUserSettings_FavoriteGIF {
@@ -501,6 +527,7 @@ class FrecencyUserSettings_FavoriteGIF$Type extends MessageType<FrecencyUserSett
         message.width = 0;
         message.height = 0;
         message.order = 0;
+        message.categoryIds = [];
         if (value !== undefined)
             reflectionMergePartial<FrecencyUserSettings_FavoriteGIF>(this, message, value);
         return message;
@@ -524,6 +551,9 @@ class FrecencyUserSettings_FavoriteGIF$Type extends MessageType<FrecencyUserSett
                     break;
                 case /* uint32 order */ 5:
                     message.order = reader.uint32();
+                    break;
+                case /* repeated string category_ids = 6 [packed = false] */ 6:
+                    message.categoryIds.push(reader.string());
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -552,6 +582,9 @@ class FrecencyUserSettings_FavoriteGIF$Type extends MessageType<FrecencyUserSett
         /* uint32 order = 5; */
         if (message.order !== 0)
             writer.tag(5, WireType.Varint).uint32(message.order);
+        /* repeated string category_ids = 6 [packed = false]; */
+        for (let i = 0; i < message.categoryIds.length; i++)
+            writer.tag(6, WireType.LengthDelimited).string(message.categoryIds[i]);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
@@ -563,17 +596,82 @@ class FrecencyUserSettings_FavoriteGIF$Type extends MessageType<FrecencyUserSett
  */
 export const FrecencyUserSettings_FavoriteGIF = new FrecencyUserSettings_FavoriteGIF$Type();
 // @generated message type with reflection information, may provide speed optimized methods
+class FrecencyUserSettings_GIFCategory$Type extends MessageType<FrecencyUserSettings_GIFCategory> {
+    constructor() {
+        super("discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory", [
+            { no: 1, name: "id", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 2, name: "name", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 3, name: "order", kind: "scalar", T: 13 /*ScalarType.UINT32*/ }
+        ]);
+    }
+    create(value?: PartialMessage<FrecencyUserSettings_GIFCategory>): FrecencyUserSettings_GIFCategory {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.id = "";
+        message.name = "";
+        message.order = 0;
+        if (value !== undefined)
+            reflectionMergePartial<FrecencyUserSettings_GIFCategory>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: FrecencyUserSettings_GIFCategory): FrecencyUserSettings_GIFCategory {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* string id */ 1:
+                    message.id = reader.string();
+                    break;
+                case /* string name */ 2:
+                    message.name = reader.string();
+                    break;
+                case /* uint32 order */ 3:
+                    message.order = reader.uint32();
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: FrecencyUserSettings_GIFCategory, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* string id = 1; */
+        if (message.id !== "")
+            writer.tag(1, WireType.LengthDelimited).string(message.id);
+        /* string name = 2; */
+        if (message.name !== "")
+            writer.tag(2, WireType.LengthDelimited).string(message.name);
+        /* uint32 order = 3; */
+        if (message.order !== 0)
+            writer.tag(3, WireType.Varint).uint32(message.order);
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory
+ */
+export const FrecencyUserSettings_GIFCategory = new FrecencyUserSettings_GIFCategory$Type();
+// @generated message type with reflection information, may provide speed optimized methods
 class FrecencyUserSettings_FavoriteGIFs$Type extends MessageType<FrecencyUserSettings_FavoriteGIFs> {
     constructor() {
         super("discord_protos.discord_users.v1.FrecencyUserSettings.FavoriteGIFs", [
             { no: 1, name: "gifs", kind: "map", K: 9 /*ScalarType.STRING*/, V: { kind: "message", T: () => FrecencyUserSettings_FavoriteGIF } },
-            { no: 2, name: "hide_tooltip", kind: "scalar", T: 8 /*ScalarType.BOOL*/ }
+            { no: 2, name: "hide_tooltip", kind: "scalar", T: 8 /*ScalarType.BOOL*/ },
+            { no: 3, name: "categories", kind: "message", repeat: 2 /*RepeatType.UNPACKED*/, T: () => FrecencyUserSettings_GIFCategory }
         ]);
     }
     create(value?: PartialMessage<FrecencyUserSettings_FavoriteGIFs>): FrecencyUserSettings_FavoriteGIFs {
         const message = globalThis.Object.create((this.messagePrototype!));
         message.gifs = {};
         message.hideTooltip = false;
+        message.categories = [];
         if (value !== undefined)
             reflectionMergePartial<FrecencyUserSettings_FavoriteGIFs>(this, message, value);
         return message;
@@ -588,6 +686,9 @@ class FrecencyUserSettings_FavoriteGIFs$Type extends MessageType<FrecencyUserSet
                     break;
                 case /* bool hide_tooltip */ 2:
                     message.hideTooltip = reader.bool();
+                    break;
+                case /* repeated discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory categories */ 3:
+                    message.categories.push(FrecencyUserSettings_GIFCategory.internalBinaryRead(reader, reader.uint32(), options));
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -627,6 +728,9 @@ class FrecencyUserSettings_FavoriteGIFs$Type extends MessageType<FrecencyUserSet
         /* bool hide_tooltip = 2; */
         if (message.hideTooltip !== false)
             writer.tag(2, WireType.Varint).bool(message.hideTooltip);
+        /* repeated discord_protos.discord_users.v1.FrecencyUserSettings.GIFCategory categories = 3; */
+        for (let i = 0; i < message.categories.length; i++)
+            FrecencyUserSettings_GIFCategory.internalBinaryWrite(message.categories[i], writer.tag(3, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
