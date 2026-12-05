@@ -4140,10 +4140,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET = 901,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_META_QUEST_APP_UPSELL_COACHMARK = 902;
-     */
-    META_QUEST_APP_UPSELL_COACHMARK = 902,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_SLAYER_STOREFRONT_GAME_EXIT_PROMO_BLOONS_2026_BF = 903;
      */
     SLAYER_STOREFRONT_GAME_EXIT_PROMO_BLOONS_2026_BF = 903,
