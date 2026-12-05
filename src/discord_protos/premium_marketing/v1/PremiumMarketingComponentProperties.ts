@@ -4218,7 +4218,11 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_SOUNDBOARD_MOBILE_COACHMARK_NUX = 921;
      */
-    SOUNDBOARD_MOBILE_COACHMARK_NUX = 921
+    SOUNDBOARD_MOBILE_COACHMARK_NUX = 921,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE = 922;
+     */
+    ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE = 922
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
