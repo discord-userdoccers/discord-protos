@@ -2707,6 +2707,8 @@ class PreloadedUserSettings(_message.Message):
 
         APP_DM_SETTINGS_FIELD_NUMBER: _builtins.int
         APP_SHARING_SETTINGS_FIELD_NUMBER: _builtins.int
+        SERVER_WIDGET_UPSELL_DISMISSED_FIELD_NUMBER: _builtins.int
+        server_widget_upsell_dismissed: _builtins.bool
         @_builtins.property
         def app_dm_settings(self) -> Global___PreloadedUserSettings.ApplicationDMSettings: ...
         @_builtins.property
@@ -2716,10 +2718,11 @@ class PreloadedUserSettings(_message.Message):
             *,
             app_dm_settings: Global___PreloadedUserSettings.ApplicationDMSettings | None = ...,
             app_sharing_settings: Global___PreloadedUserSettings.ApplicationSharingSettings | None = ...,
+            server_widget_upsell_dismissed: _builtins.bool = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _typing.Literal["_app_dm_settings", b"_app_dm_settings", "_app_sharing_settings", b"_app_sharing_settings", "app_dm_settings", b"app_dm_settings", "app_sharing_settings", b"app_sharing_settings"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_app_dm_settings", b"_app_dm_settings", "_app_sharing_settings", b"_app_sharing_settings", "app_dm_settings", b"app_dm_settings", "app_sharing_settings", b"app_sharing_settings"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_app_dm_settings", b"_app_dm_settings", "_app_sharing_settings", b"_app_sharing_settings", "app_dm_settings", b"app_dm_settings", "app_sharing_settings", b"app_sharing_settings", "server_widget_upsell_dismissed", b"server_widget_upsell_dismissed"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         _WhichOneofReturnType__app_dm_settings: _TypeAlias = _typing.Literal["app_dm_settings"]  # noqa: Y015
         _WhichOneofArgType__app_dm_settings: _TypeAlias = _typing.Literal["_app_dm_settings", b"_app_dm_settings"]  # noqa: Y015

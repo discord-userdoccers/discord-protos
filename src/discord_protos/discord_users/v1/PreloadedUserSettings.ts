@@ -1453,6 +1453,10 @@ export interface PreloadedUserSettings_ApplicationSettings {
      * @generated from protobuf field: optional discord_protos.discord_users.v1.PreloadedUserSettings.ApplicationSharingSettings app_sharing_settings = 2
      */
     appSharingSettings?: PreloadedUserSettings_ApplicationSharingSettings;
+    /**
+     * @generated from protobuf field: bool server_widget_upsell_dismissed = 3
+     */
+    serverWidgetUpsellDismissed: boolean;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.AllApplicationSettings
@@ -6263,11 +6267,13 @@ class PreloadedUserSettings_ApplicationSettings$Type extends MessageType<Preload
     constructor() {
         super("discord_protos.discord_users.v1.PreloadedUserSettings.ApplicationSettings", [
             { no: 1, name: "app_dm_settings", kind: "message", T: () => PreloadedUserSettings_ApplicationDMSettings },
-            { no: 2, name: "app_sharing_settings", kind: "message", T: () => PreloadedUserSettings_ApplicationSharingSettings }
+            { no: 2, name: "app_sharing_settings", kind: "message", T: () => PreloadedUserSettings_ApplicationSharingSettings },
+            { no: 3, name: "server_widget_upsell_dismissed", kind: "scalar", T: 8 /*ScalarType.BOOL*/ }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings_ApplicationSettings>): PreloadedUserSettings_ApplicationSettings {
         const message = globalThis.Object.create((this.messagePrototype!));
+        message.serverWidgetUpsellDismissed = false;
         if (value !== undefined)
             reflectionMergePartial<PreloadedUserSettings_ApplicationSettings>(this, message, value);
         return message;
@@ -6282,6 +6288,9 @@ class PreloadedUserSettings_ApplicationSettings$Type extends MessageType<Preload
                     break;
                 case /* optional discord_protos.discord_users.v1.PreloadedUserSettings.ApplicationSharingSettings app_sharing_settings */ 2:
                     message.appSharingSettings = PreloadedUserSettings_ApplicationSharingSettings.internalBinaryRead(reader, reader.uint32(), options, message.appSharingSettings);
+                    break;
+                case /* bool server_widget_upsell_dismissed */ 3:
+                    message.serverWidgetUpsellDismissed = reader.bool();
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -6301,6 +6310,9 @@ class PreloadedUserSettings_ApplicationSettings$Type extends MessageType<Preload
         /* optional discord_protos.discord_users.v1.PreloadedUserSettings.ApplicationSharingSettings app_sharing_settings = 2; */
         if (message.appSharingSettings)
             PreloadedUserSettings_ApplicationSharingSettings.internalBinaryWrite(message.appSharingSettings, writer.tag(2, WireType.LengthDelimited).fork(), options).join();
+        /* bool server_widget_upsell_dismissed = 3; */
+        if (message.serverWidgetUpsellDismissed !== false)
+            writer.tag(3, WireType.Varint).bool(message.serverWidgetUpsellDismissed);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
