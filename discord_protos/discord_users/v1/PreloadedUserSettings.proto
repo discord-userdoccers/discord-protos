@@ -354,6 +354,7 @@ message PreloadedUserSettings {
     repeated AdTopic ad_topic_opt_outs = 34;
     optional google.protobuf.BoolValue swp_message_promotion_opted_out = 35;
     optional google.protobuf.BoolValue personal_access_opted_out = 36;
+    optional google.protobuf.BoolValue dm_friends_only = 37;
   }
 
   message DebugSettings {

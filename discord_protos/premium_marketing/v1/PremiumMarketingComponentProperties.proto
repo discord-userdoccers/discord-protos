@@ -828,6 +828,7 @@ message PremiumMarketingComponentProperties {
   message GiftReminderNagbar {
     string body = 1;
     optional LocalizedString body_localized = 2;
+    optional HelpArticle help_article = 3;
   }
 
   message GiftReminderCoachmark {
@@ -837,6 +838,7 @@ message PremiumMarketingComponentProperties {
     optional ThemeAwareAsset asset = 4;
     optional LocalizedString header_localized = 5;
     optional LocalizedString body_localized = 6;
+    optional HelpArticle help_article = 7;
   }
 
   message PremiumTabTooltip {
