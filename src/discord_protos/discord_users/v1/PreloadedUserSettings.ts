@@ -1413,6 +1413,14 @@ export interface PreloadedUserSettings_SafetySettings {
      * @generated from protobuf field: optional google.protobuf.BoolValue subscription_purchases_allowed = 4
      */
     subscriptionPurchasesAllowed?: BoolValue;
+    /**
+     * @generated from protobuf field: optional google.protobuf.BoolValue dm_friends_only_override = 5
+     */
+    dmFriendsOnlyOverride?: BoolValue;
+    /**
+     * @generated from protobuf field: discord_protos.discord_users.v1.PreloadedUserSettings.ProfileVisibility profile_visibility_override = 6
+     */
+    profileVisibilityOverride: PreloadedUserSettings_ProfileVisibility;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.ICYMISettings
@@ -6059,13 +6067,16 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
             { no: 1, name: "safety_settings_preset", kind: "enum", T: () => ["discord_protos.discord_users.v1.PreloadedUserSettings.SafetySettingsPresetType", PreloadedUserSettings_SafetySettingsPresetType, "SAFETY_SETTINGS_PRESET_TYPE_"] },
             { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 /*ScalarType.BOOL*/ },
             { no: 3, name: "spending_limit_settings", kind: "message", T: () => PreloadedUserSettings_SpendingLimitSettings },
-            { no: 4, name: "subscription_purchases_allowed", kind: "message", T: () => BoolValue }
+            { no: 4, name: "subscription_purchases_allowed", kind: "message", T: () => BoolValue },
+            { no: 5, name: "dm_friends_only_override", kind: "message", T: () => BoolValue },
+            { no: 6, name: "profile_visibility_override", kind: "enum", T: () => ["discord_protos.discord_users.v1.PreloadedUserSettings.ProfileVisibility", PreloadedUserSettings_ProfileVisibility, "PROFILE_VISIBILITY_"] }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings_SafetySettings>): PreloadedUserSettings_SafetySettings {
         const message = globalThis.Object.create((this.messagePrototype!));
         message.safetySettingsPreset = 0;
         message.ignoreProfileSpeedbumpDisabled = false;
+        message.profileVisibilityOverride = 0;
         if (value !== undefined)
             reflectionMergePartial<PreloadedUserSettings_SafetySettings>(this, message, value);
         return message;
@@ -6086,6 +6097,12 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
                     break;
                 case /* optional google.protobuf.BoolValue subscription_purchases_allowed */ 4:
                     message.subscriptionPurchasesAllowed = BoolValue.internalBinaryRead(reader, reader.uint32(), options, message.subscriptionPurchasesAllowed);
+                    break;
+                case /* optional google.protobuf.BoolValue dm_friends_only_override */ 5:
+                    message.dmFriendsOnlyOverride = BoolValue.internalBinaryRead(reader, reader.uint32(), options, message.dmFriendsOnlyOverride);
+                    break;
+                case /* discord_protos.discord_users.v1.PreloadedUserSettings.ProfileVisibility profile_visibility_override */ 6:
+                    message.profileVisibilityOverride = reader.int32();
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -6111,6 +6128,12 @@ class PreloadedUserSettings_SafetySettings$Type extends MessageType<PreloadedUse
         /* optional google.protobuf.BoolValue subscription_purchases_allowed = 4; */
         if (message.subscriptionPurchasesAllowed)
             BoolValue.internalBinaryWrite(message.subscriptionPurchasesAllowed, writer.tag(4, WireType.LengthDelimited).fork(), options).join();
+        /* optional google.protobuf.BoolValue dm_friends_only_override = 5; */
+        if (message.dmFriendsOnlyOverride)
+            BoolValue.internalBinaryWrite(message.dmFriendsOnlyOverride, writer.tag(5, WireType.LengthDelimited).fork(), options).join();
+        /* discord_protos.discord_users.v1.PreloadedUserSettings.ProfileVisibility profile_visibility_override = 6; */
+        if (message.profileVisibilityOverride !== 0)
+            writer.tag(6, WireType.Varint).int32(message.profileVisibilityOverride);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

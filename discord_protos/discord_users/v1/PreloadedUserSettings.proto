@@ -552,6 +552,8 @@ message PreloadedUserSettings {
     bool ignore_profile_speedbump_disabled = 2;
     optional SpendingLimitSettings spending_limit_settings = 3;
     optional google.protobuf.BoolValue subscription_purchases_allowed = 4;
+    optional google.protobuf.BoolValue dm_friends_only_override = 5;
+    ProfileVisibility profile_visibility_override = 6;
   }
 
   message ICYMISettings {
