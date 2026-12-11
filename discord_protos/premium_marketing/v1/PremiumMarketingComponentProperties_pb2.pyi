@@ -672,6 +672,9 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_STREAM_DRAWING_STREAMER_EDUCATION_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 920
         DISMISSIBLE_CONTENT_SOUNDBOARD_MOBILE_COACHMARK_NUX: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 921
         DISMISSIBLE_CONTENT_ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 922
+        DISMISSIBLE_CONTENT_GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 923
+        DISMISSIBLE_CONTENT_CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 924
+        DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 925
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1240,6 +1243,9 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_STREAM_DRAWING_STREAMER_EDUCATION_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 920
     DISMISSIBLE_CONTENT_SOUNDBOARD_MOBILE_COACHMARK_NUX: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 921
     DISMISSIBLE_CONTENT_ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 922
+    DISMISSIBLE_CONTENT_GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 923
+    DISMISSIBLE_CONTENT_CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 924
+    DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 925
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)

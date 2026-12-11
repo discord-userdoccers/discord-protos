@@ -4226,7 +4226,19 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE = 922;
      */
-    ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE = 922
+    ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE = 922,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK = 923;
+     */
+    GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK = 923,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER = 924;
+     */
+    CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER = 924,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925;
+     */
+    NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
