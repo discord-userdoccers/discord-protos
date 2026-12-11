@@ -249,6 +249,12 @@ export interface PremiumMarketingComponentProperties {
          */
         orbsConfirmationModal: PremiumMarketingComponentProperties_OrbsConfirmationModal;
     } | {
+        oneofKind: "shopGiftIcon";
+        /**
+         * @generated from protobuf field: discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon shop_gift_icon = 40
+         */
+        shopGiftIcon: PremiumMarketingComponentProperties_ShopGiftIcon;
+    } | {
         oneofKind: undefined;
     };
 }
@@ -1860,6 +1866,15 @@ export interface PremiumMarketingComponentProperties_OrbsConfirmationModal {
     subheader: string;
 }
 /**
+ * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon
+ */
+export interface PremiumMarketingComponentProperties_ShopGiftIcon {
+    /**
+     * @generated from protobuf field: string trinket_animation = 1
+     */
+    trinketAnimation: string;
+}
+/**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ButtonAction
  */
 export enum PremiumMarketingComponentProperties_ButtonAction {
@@ -1906,7 +1921,15 @@ export enum PremiumMarketingComponentProperties_ButtonAction {
     /**
      * @generated from protobuf enum value: BUTTON_ACTION_OPEN_GIFT_MODAL = 10;
      */
-    OPEN_GIFT_MODAL = 10
+    OPEN_GIFT_MODAL = 10,
+    /**
+     * @generated from protobuf enum value: BUTTON_ACTION_OPEN_BADGE_DIRECTORY = 11;
+     */
+    OPEN_BADGE_DIRECTORY = 11,
+    /**
+     * @generated from protobuf enum value: BUTTON_ACTION_OPEN_EDIT_PROFILE = 12;
+     */
+    OPEN_EDIT_PROFILE = 12
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.GiftModalDestination
@@ -4423,7 +4446,8 @@ class PremiumMarketingComponentProperties$Type extends MessageType<PremiumMarket
             { no: 36, name: "announcement_modal_video_led", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_AnnouncementModalVideoLed },
             { no: 37, name: "announcement_modal_two_panel", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_AnnouncementModalTwoPanel },
             { no: 38, name: "nitro_home_section_header", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_NitroHomeSectionHeader },
-            { no: 39, name: "orbs_confirmation_modal", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_OrbsConfirmationModal }
+            { no: 39, name: "orbs_confirmation_modal", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_OrbsConfirmationModal },
+            { no: 40, name: "shop_gift_icon", kind: "message", oneof: "properties", T: () => PremiumMarketingComponentProperties_ShopGiftIcon }
         ]);
     }
     create(value?: PartialMessage<PremiumMarketingComponentProperties>): PremiumMarketingComponentProperties {
@@ -4668,6 +4692,12 @@ class PremiumMarketingComponentProperties$Type extends MessageType<PremiumMarket
                         orbsConfirmationModal: PremiumMarketingComponentProperties_OrbsConfirmationModal.internalBinaryRead(reader, reader.uint32(), options, (message.properties as any).orbsConfirmationModal)
                     };
                     break;
+                case /* discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon shop_gift_icon */ 40:
+                    message.properties = {
+                        oneofKind: "shopGiftIcon",
+                        shopGiftIcon: PremiumMarketingComponentProperties_ShopGiftIcon.internalBinaryRead(reader, reader.uint32(), options, (message.properties as any).shopGiftIcon)
+                    };
+                    break;
                 default:
                     let u = options.readUnknownField;
                     if (u === "throw")
@@ -4797,6 +4827,9 @@ class PremiumMarketingComponentProperties$Type extends MessageType<PremiumMarket
         /* discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.OrbsConfirmationModal orbs_confirmation_modal = 39; */
         if (message.properties.oneofKind === "orbsConfirmationModal")
             PremiumMarketingComponentProperties_OrbsConfirmationModal.internalBinaryWrite(message.properties.orbsConfirmationModal, writer.tag(39, WireType.LengthDelimited).fork(), options).join();
+        /* discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon shop_gift_icon = 40; */
+        if (message.properties.oneofKind === "shopGiftIcon")
+            PremiumMarketingComponentProperties_ShopGiftIcon.internalBinaryWrite(message.properties.shopGiftIcon, writer.tag(40, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
@@ -9392,3 +9425,50 @@ class PremiumMarketingComponentProperties_OrbsConfirmationModal$Type extends Mes
  * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.OrbsConfirmationModal
  */
 export const PremiumMarketingComponentProperties_OrbsConfirmationModal = new PremiumMarketingComponentProperties_OrbsConfirmationModal$Type();
+// @generated message type with reflection information, may provide speed optimized methods
+class PremiumMarketingComponentProperties_ShopGiftIcon$Type extends MessageType<PremiumMarketingComponentProperties_ShopGiftIcon> {
+    constructor() {
+        super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon", [
+            { no: 1, name: "trinket_animation", kind: "scalar", T: 9 /*ScalarType.STRING*/ }
+        ]);
+    }
+    create(value?: PartialMessage<PremiumMarketingComponentProperties_ShopGiftIcon>): PremiumMarketingComponentProperties_ShopGiftIcon {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.trinketAnimation = "";
+        if (value !== undefined)
+            reflectionMergePartial<PremiumMarketingComponentProperties_ShopGiftIcon>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PremiumMarketingComponentProperties_ShopGiftIcon): PremiumMarketingComponentProperties_ShopGiftIcon {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* string trinket_animation */ 1:
+                    message.trinketAnimation = reader.string();
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: PremiumMarketingComponentProperties_ShopGiftIcon, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* string trinket_animation = 1; */
+        if (message.trinketAnimation !== "")
+            writer.tag(1, WireType.LengthDelimited).string(message.trinketAnimation);
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon
+ */
+export const PremiumMarketingComponentProperties_ShopGiftIcon = new PremiumMarketingComponentProperties_ShopGiftIcon$Type();

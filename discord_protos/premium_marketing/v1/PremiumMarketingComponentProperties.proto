@@ -17,6 +17,8 @@ message PremiumMarketingComponentProperties {
     BUTTON_ACTION_OPEN_GUILD_BOOST_CHECKOUT = 8;
     BUTTON_ACTION_OPEN_SHOP = 9;
     BUTTON_ACTION_OPEN_GIFT_MODAL = 10;
+    BUTTON_ACTION_OPEN_BADGE_DIRECTORY = 11;
+    BUTTON_ACTION_OPEN_EDIT_PROFILE = 12;
   }
 
   message LocalizedString {
@@ -1142,6 +1144,10 @@ message PremiumMarketingComponentProperties {
     string subheader = 5;
   }
 
+  message ShopGiftIcon {
+    string trinket_animation = 1;
+  }
+
   string content_identifier = 3;
   bool is_default_base = 18;
   oneof properties {
@@ -1182,6 +1188,7 @@ message PremiumMarketingComponentProperties {
     AnnouncementModalTwoPanel announcement_modal_two_panel = 37;
     NitroHomeSectionHeader nitro_home_section_header = 38;
     OrbsConfirmationModal orbs_confirmation_modal = 39;
+    ShopGiftIcon shop_gift_icon = 40;
   }
 
 }
