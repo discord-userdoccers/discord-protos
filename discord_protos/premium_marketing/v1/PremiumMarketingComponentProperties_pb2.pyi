@@ -43,6 +43,7 @@ class PremiumMarketingComponentProperties(_message.Message):
         BUTTON_ACTION_OPEN_GIFT_MODAL: PremiumMarketingComponentProperties._ButtonAction.ValueType  # 10
         BUTTON_ACTION_OPEN_BADGE_DIRECTORY: PremiumMarketingComponentProperties._ButtonAction.ValueType  # 11
         BUTTON_ACTION_OPEN_EDIT_PROFILE: PremiumMarketingComponentProperties._ButtonAction.ValueType  # 12
+        BUTTON_ACTION_OPEN_SETTINGS_PHOENIX: PremiumMarketingComponentProperties._ButtonAction.ValueType  # 13
 
     class ButtonAction(_ButtonAction, metaclass=_ButtonActionEnumTypeWrapper): ...
     BUTTON_ACTION_UNSPECIFIED: PremiumMarketingComponentProperties.ButtonAction.ValueType  # 0
@@ -58,6 +59,7 @@ class PremiumMarketingComponentProperties(_message.Message):
     BUTTON_ACTION_OPEN_GIFT_MODAL: PremiumMarketingComponentProperties.ButtonAction.ValueType  # 10
     BUTTON_ACTION_OPEN_BADGE_DIRECTORY: PremiumMarketingComponentProperties.ButtonAction.ValueType  # 11
     BUTTON_ACTION_OPEN_EDIT_PROFILE: PremiumMarketingComponentProperties.ButtonAction.ValueType  # 12
+    BUTTON_ACTION_OPEN_SETTINGS_PHOENIX: PremiumMarketingComponentProperties.ButtonAction.ValueType  # 13
 
     class _GiftModalDestination:
         ValueType = _typing.NewType("ValueType", _builtins.int)
@@ -679,6 +681,8 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 923
         DISMISSIBLE_CONTENT_CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 924
         DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 925
+        DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 926
+        DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 927
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1250,6 +1254,8 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_GIFT_CARDS_HOLIDAY_MARKETING_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 923
     DISMISSIBLE_CONTENT_CUSTOM_TYPING_INDICATOR_DESKTOP_MARKETING_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 924
     DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 925
+    DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 926
+    DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 927
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)

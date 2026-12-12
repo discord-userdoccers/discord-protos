@@ -1929,7 +1929,11 @@ export enum PremiumMarketingComponentProperties_ButtonAction {
     /**
      * @generated from protobuf enum value: BUTTON_ACTION_OPEN_EDIT_PROFILE = 12;
      */
-    OPEN_EDIT_PROFILE = 12
+    OPEN_EDIT_PROFILE = 12,
+    /**
+     * @generated from protobuf enum value: BUTTON_ACTION_OPEN_SETTINGS_PHOENIX = 13;
+     */
+    OPEN_SETTINGS_PHOENIX = 13
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.GiftModalDestination
@@ -4261,7 +4265,15 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925;
      */
-    NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925
+    NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT = 926;
+     */
+    CLIPS_PROFILE_WIDGET_NUX_POPOUT = 926,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE = 927;
+     */
+    CLIPS_PROFILE_WIDGET_NUX_BADGE = 927
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant

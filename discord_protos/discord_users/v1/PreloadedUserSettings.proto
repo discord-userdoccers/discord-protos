@@ -280,6 +280,7 @@ message PreloadedUserSettings {
     optional google.protobuf.BoolValue notify_friends_on_come_online = 25;
     optional google.protobuf.BoolValue notify_server_members_on_go_live = 26;
     optional google.protobuf.BoolValue notify_friends_on_custom_status_update = 27;
+    optional google.protobuf.BoolValue contextual_mention_badge_colors = 28;
   }
 
   enum GuildActivityStatusRestrictionDefault {
