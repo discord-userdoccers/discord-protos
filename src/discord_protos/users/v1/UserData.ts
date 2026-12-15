@@ -1805,6 +1805,10 @@ export enum UserData_ClassificationType {
      */
     APP_DISABLE_GUILD_INSTALLS_SMITE = 3248,
     /**
+     * @generated from protobuf enum value: CLASSIFICATION_TYPE_BAD_BOT_QUARANTINE_PROPAGATE_NEW_BOT_SMITE = 3250;
+     */
+    BAD_BOT_QUARANTINE_PROPAGATE_NEW_BOT_SMITE = 3250,
+    /**
      * @generated from protobuf enum value: CLASSIFICATION_TYPE_PRESENCE_IN_VIOLATIVE_GUILD_HIGH_RISK = 4000;
      */
     PRESENCE_IN_VIOLATIVE_GUILD_HIGH_RISK = 4000,
@@ -1836,6 +1840,10 @@ export enum UserData_ClassificationType {
      * @generated from protobuf enum value: CLASSIFICATION_TYPE_OWNER_OF_INAUTHENTIC_ENGAGEMENT_GUILD = 4150;
      */
     OWNER_OF_INAUTHENTIC_ENGAGEMENT_GUILD = 4150,
+    /**
+     * @generated from protobuf enum value: CLASSIFICATION_TYPE_OWNER_OF_QUARANTINED_BOT = 4160;
+     */
+    OWNER_OF_QUARANTINED_BOT = 4160,
     /**
      * @generated from protobuf enum value: CLASSIFICATION_TYPE_CSAM_ADMIN = 5000;
      */

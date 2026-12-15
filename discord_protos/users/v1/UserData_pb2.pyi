@@ -303,6 +303,7 @@ class UserData(_message.Message):
         CLASSIFICATION_TYPE_APP_DELETE_SPAM_SMITE: UserData._ClassificationType.ValueType  # 3246
         CLASSIFICATION_TYPE_APP_DELETE_SPAM_SILENT_SMITE: UserData._ClassificationType.ValueType  # 3247
         CLASSIFICATION_TYPE_APP_DISABLE_GUILD_INSTALLS_SMITE: UserData._ClassificationType.ValueType  # 3248
+        CLASSIFICATION_TYPE_BAD_BOT_QUARANTINE_PROPAGATE_NEW_BOT_SMITE: UserData._ClassificationType.ValueType  # 3250
         CLASSIFICATION_TYPE_PRESENCE_IN_VIOLATIVE_GUILD_HIGH_RISK: UserData._ClassificationType.ValueType  # 4000
         CLASSIFICATION_TYPE_PRESENCE_IN_VIOLATIVE_GUILD_MEDIUM_RISK: UserData._ClassificationType.ValueType  # 4010
         CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_VERY_HIGH_RISK: UserData._ClassificationType.ValueType  # 4100
@@ -311,6 +312,7 @@ class UserData(_message.Message):
         CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_LOW_RISK: UserData._ClassificationType.ValueType  # 4130
         CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_COPYRIGHT: UserData._ClassificationType.ValueType  # 4140
         CLASSIFICATION_TYPE_OWNER_OF_INAUTHENTIC_ENGAGEMENT_GUILD: UserData._ClassificationType.ValueType  # 4150
+        CLASSIFICATION_TYPE_OWNER_OF_QUARANTINED_BOT: UserData._ClassificationType.ValueType  # 4160
         CLASSIFICATION_TYPE_CSAM_ADMIN: UserData._ClassificationType.ValueType  # 5000
         CLASSIFICATION_TYPE_CSAM_GUILD_ADMIN: UserData._ClassificationType.ValueType  # 5005
         CLASSIFICATION_TYPE_CSAM_NON_DEDICATED_GUILD_ADMIN: UserData._ClassificationType.ValueType  # 5006
@@ -1059,6 +1061,7 @@ class UserData(_message.Message):
     CLASSIFICATION_TYPE_APP_DELETE_SPAM_SMITE: UserData.ClassificationType.ValueType  # 3246
     CLASSIFICATION_TYPE_APP_DELETE_SPAM_SILENT_SMITE: UserData.ClassificationType.ValueType  # 3247
     CLASSIFICATION_TYPE_APP_DISABLE_GUILD_INSTALLS_SMITE: UserData.ClassificationType.ValueType  # 3248
+    CLASSIFICATION_TYPE_BAD_BOT_QUARANTINE_PROPAGATE_NEW_BOT_SMITE: UserData.ClassificationType.ValueType  # 3250
     CLASSIFICATION_TYPE_PRESENCE_IN_VIOLATIVE_GUILD_HIGH_RISK: UserData.ClassificationType.ValueType  # 4000
     CLASSIFICATION_TYPE_PRESENCE_IN_VIOLATIVE_GUILD_MEDIUM_RISK: UserData.ClassificationType.ValueType  # 4010
     CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_VERY_HIGH_RISK: UserData.ClassificationType.ValueType  # 4100
@@ -1067,6 +1070,7 @@ class UserData(_message.Message):
     CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_LOW_RISK: UserData.ClassificationType.ValueType  # 4130
     CLASSIFICATION_TYPE_OWNER_OF_VIOLATIVE_GUILD_COPYRIGHT: UserData.ClassificationType.ValueType  # 4140
     CLASSIFICATION_TYPE_OWNER_OF_INAUTHENTIC_ENGAGEMENT_GUILD: UserData.ClassificationType.ValueType  # 4150
+    CLASSIFICATION_TYPE_OWNER_OF_QUARANTINED_BOT: UserData.ClassificationType.ValueType  # 4160
     CLASSIFICATION_TYPE_CSAM_ADMIN: UserData.ClassificationType.ValueType  # 5000
     CLASSIFICATION_TYPE_CSAM_GUILD_ADMIN: UserData.ClassificationType.ValueType  # 5005
     CLASSIFICATION_TYPE_CSAM_NON_DEDICATED_GUILD_ADMIN: UserData.ClassificationType.ValueType  # 5006
