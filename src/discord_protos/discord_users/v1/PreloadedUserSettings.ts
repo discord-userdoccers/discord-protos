@@ -1309,6 +1309,10 @@ export interface PreloadedUserSettings_AudioContextSetting {
      * @generated from protobuf field: bool soundboard_muted = 4
      */
     soundboardMuted: boolean;
+    /**
+     * @generated from protobuf field: fixed64 soundboard_muted_until_ms = 5
+     */
+    soundboardMutedUntilMs: bigint;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.AudioSettings
@@ -5587,7 +5591,8 @@ class PreloadedUserSettings_AudioContextSetting$Type extends MessageType<Preload
             { no: 1, name: "muted", kind: "scalar", T: 8 /*ScalarType.BOOL*/ },
             { no: 2, name: "volume", kind: "scalar", T: 2 /*ScalarType.FLOAT*/ },
             { no: 3, name: "modified_at", kind: "scalar", T: 6 /*ScalarType.FIXED64*/, L: 0 /*LongType.BIGINT*/ },
-            { no: 4, name: "soundboard_muted", kind: "scalar", T: 8 /*ScalarType.BOOL*/ }
+            { no: 4, name: "soundboard_muted", kind: "scalar", T: 8 /*ScalarType.BOOL*/ },
+            { no: 5, name: "soundboard_muted_until_ms", kind: "scalar", T: 6 /*ScalarType.FIXED64*/, L: 0 /*LongType.BIGINT*/ }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings_AudioContextSetting>): PreloadedUserSettings_AudioContextSetting {
@@ -5596,6 +5601,7 @@ class PreloadedUserSettings_AudioContextSetting$Type extends MessageType<Preload
         message.volume = 0;
         message.modifiedAt = 0n;
         message.soundboardMuted = false;
+        message.soundboardMutedUntilMs = 0n;
         if (value !== undefined)
             reflectionMergePartial<PreloadedUserSettings_AudioContextSetting>(this, message, value);
         return message;
@@ -5616,6 +5622,9 @@ class PreloadedUserSettings_AudioContextSetting$Type extends MessageType<Preload
                     break;
                 case /* bool soundboard_muted */ 4:
                     message.soundboardMuted = reader.bool();
+                    break;
+                case /* fixed64 soundboard_muted_until_ms */ 5:
+                    message.soundboardMutedUntilMs = reader.fixed64().toBigInt();
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -5641,6 +5650,9 @@ class PreloadedUserSettings_AudioContextSetting$Type extends MessageType<Preload
         /* bool soundboard_muted = 4; */
         if (message.soundboardMuted !== false)
             writer.tag(4, WireType.Varint).bool(message.soundboardMuted);
+        /* fixed64 soundboard_muted_until_ms = 5; */
+        if (message.soundboardMutedUntilMs !== 0n)
+            writer.tag(5, WireType.Bit64).fixed64(message.soundboardMutedUntilMs);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

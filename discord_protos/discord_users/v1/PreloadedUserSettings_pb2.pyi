@@ -2407,10 +2407,12 @@ class PreloadedUserSettings(_message.Message):
         VOLUME_FIELD_NUMBER: _builtins.int
         MODIFIED_AT_FIELD_NUMBER: _builtins.int
         SOUNDBOARD_MUTED_FIELD_NUMBER: _builtins.int
+        SOUNDBOARD_MUTED_UNTIL_MS_FIELD_NUMBER: _builtins.int
         muted: _builtins.bool
         volume: _builtins.float
         modified_at: _builtins.int
         soundboard_muted: _builtins.bool
+        soundboard_muted_until_ms: _builtins.int
         def __init__(
             self,
             *,
@@ -2418,10 +2420,11 @@ class PreloadedUserSettings(_message.Message):
             volume: _builtins.float = ...,
             modified_at: _builtins.int = ...,
             soundboard_muted: _builtins.bool = ...,
+            soundboard_muted_until_ms: _builtins.int = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["modified_at", b"modified_at", "muted", b"muted", "soundboard_muted", b"soundboard_muted", "volume", b"volume"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["modified_at", b"modified_at", "muted", b"muted", "soundboard_muted", b"soundboard_muted", "soundboard_muted_until_ms", b"soundboard_muted_until_ms", "volume", b"volume"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 
