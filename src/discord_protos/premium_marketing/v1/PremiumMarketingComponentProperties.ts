@@ -1620,6 +1620,10 @@ export interface PremiumMarketingComponentProperties_NitroPerkCard {
      * @generated from protobuf field: uint32 position = 10
      */
     position: number;
+    /**
+     * @generated from protobuf field: discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection nitro_home_section = 11
+     */
+    nitroHomeSection: PremiumMarketingComponentProperties_NitroPerkCardNitroHomeSection;
 }
 /**
  * @generated from protobuf message discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.CollectionPageMarketingBlock
@@ -3435,10 +3439,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     FAVORITES_SERVER_ONBOARDING_MENU_ITEM = 695,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT = 697;
-     */
-    MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT = 697,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GAME_ACCOUNT_LINK_RECURRING_UPSELL = 698;
      */
     GAME_ACCOUNT_LINK_RECURRING_UPSELL = 698,
@@ -4346,6 +4346,27 @@ export enum PremiumMarketingComponentProperties_NitroPerkCardPlacement {
      * @generated from protobuf enum value: NITRO_PERK_CARD_PLACEMENT_NITRO_HOME = 2;
      */
     NITRO_HOME = 2
+}
+/**
+ * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection
+ */
+export enum PremiumMarketingComponentProperties_NitroPerkCardNitroHomeSection {
+    /**
+     * @generated from protobuf enum value: NITRO_PERK_CARD_NITRO_HOME_SECTION_UNSPECIFIED = 0;
+     */
+    UNSPECIFIED = 0,
+    /**
+     * @generated from protobuf enum value: NITRO_PERK_CARD_NITRO_HOME_SECTION_REWARDS = 1;
+     */
+    REWARDS = 1,
+    /**
+     * @generated from protobuf enum value: NITRO_PERK_CARD_NITRO_HOME_SECTION_BANNER = 2;
+     */
+    BANNER = 2,
+    /**
+     * @generated from protobuf enum value: NITRO_PERK_CARD_NITRO_HOME_SECTION_WHATS_NEW = 3;
+     */
+    WHATS_NEW = 3
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AnnouncementModalPerkIcon
@@ -8633,7 +8654,8 @@ class PremiumMarketingComponentProperties_NitroPerkCard$Type extends MessageType
             { no: 7, name: "foreground", kind: "message", T: () => PremiumMarketingComponentProperties_ThemeAwareAsset },
             { no: 8, name: "third_party_logo", kind: "message", T: () => PremiumMarketingComponentProperties_ThemeAwareAsset },
             { no: 9, name: "placements", kind: "enum", repeat: 1 /*RepeatType.PACKED*/, T: () => ["discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardPlacement", PremiumMarketingComponentProperties_NitroPerkCardPlacement, "NITRO_PERK_CARD_PLACEMENT_"] },
-            { no: 10, name: "position", kind: "scalar", T: 13 /*ScalarType.UINT32*/ }
+            { no: 10, name: "position", kind: "scalar", T: 13 /*ScalarType.UINT32*/ },
+            { no: 11, name: "nitro_home_section", kind: "enum", T: () => ["discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection", PremiumMarketingComponentProperties_NitroPerkCardNitroHomeSection, "NITRO_PERK_CARD_NITRO_HOME_SECTION_"] }
         ]);
     }
     create(value?: PartialMessage<PremiumMarketingComponentProperties_NitroPerkCard>): PremiumMarketingComponentProperties_NitroPerkCard {
@@ -8642,6 +8664,7 @@ class PremiumMarketingComponentProperties_NitroPerkCard$Type extends MessageType
         message.description = "";
         message.placements = [];
         message.position = 0;
+        message.nitroHomeSection = 0;
         if (value !== undefined)
             reflectionMergePartial<PremiumMarketingComponentProperties_NitroPerkCard>(this, message, value);
         return message;
@@ -8684,6 +8707,9 @@ class PremiumMarketingComponentProperties_NitroPerkCard$Type extends MessageType
                     break;
                 case /* uint32 position */ 10:
                     message.position = reader.uint32();
+                    break;
+                case /* discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection nitro_home_section */ 11:
+                    message.nitroHomeSection = reader.int32();
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -8731,6 +8757,9 @@ class PremiumMarketingComponentProperties_NitroPerkCard$Type extends MessageType
         /* uint32 position = 10; */
         if (message.position !== 0)
             writer.tag(10, WireType.Varint).uint32(message.position);
+        /* discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection nitro_home_section = 11; */
+        if (message.nitroHomeSection !== 0)
+            writer.tag(11, WireType.Varint).int32(message.nitroHomeSection);
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

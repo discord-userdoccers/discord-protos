@@ -473,7 +473,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_NAGBAR_QUEST_APP_UPSELL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 691
         DISMISSIBLE_CONTENT_FAVORITES_SERVER_ONBOARDING_INTRO: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 694
         DISMISSIBLE_CONTENT_FAVORITES_SERVER_ONBOARDING_MENU_ITEM: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 695
-        DISMISSIBLE_CONTENT_MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 697
         DISMISSIBLE_CONTENT_GAME_ACCOUNT_LINK_RECURRING_UPSELL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 698
         DISMISSIBLE_CONTENT_WISHLIST_MOBILE_VIEWER_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 699
         DISMISSIBLE_CONTENT_EMPTY_GAME_SERVER_TAB: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 700
@@ -1045,7 +1044,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_NAGBAR_QUEST_APP_UPSELL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 691
     DISMISSIBLE_CONTENT_FAVORITES_SERVER_ONBOARDING_INTRO: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 694
     DISMISSIBLE_CONTENT_FAVORITES_SERVER_ONBOARDING_MENU_ITEM: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 695
-    DISMISSIBLE_CONTENT_MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 697
     DISMISSIBLE_CONTENT_GAME_ACCOUNT_LINK_RECURRING_UPSELL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 698
     DISMISSIBLE_CONTENT_WISHLIST_MOBILE_VIEWER_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 699
     DISMISSIBLE_CONTENT_EMPTY_GAME_SERVER_TAB: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 700
@@ -1318,6 +1316,23 @@ class PremiumMarketingComponentProperties(_message.Message):
     NITRO_PERK_CARD_PLACEMENT_UNSPECIFIED: PremiumMarketingComponentProperties.NitroPerkCardPlacement.ValueType  # 0
     NITRO_PERK_CARD_PLACEMENT_MARKETING_PAGE: PremiumMarketingComponentProperties.NitroPerkCardPlacement.ValueType  # 1
     NITRO_PERK_CARD_PLACEMENT_NITRO_HOME: PremiumMarketingComponentProperties.NitroPerkCardPlacement.ValueType  # 2
+
+    class _NitroPerkCardNitroHomeSection:
+        ValueType = _typing.NewType("ValueType", _builtins.int)
+        V: _TypeAlias = ValueType  # noqa: Y015
+
+    class _NitroPerkCardNitroHomeSectionEnumTypeWrapper(_enum_type_wrapper._EnumTypeWrapper[PremiumMarketingComponentProperties._NitroPerkCardNitroHomeSection.ValueType], _builtins.type):
+        DESCRIPTOR: _descriptor.EnumDescriptor
+        NITRO_PERK_CARD_NITRO_HOME_SECTION_UNSPECIFIED: PremiumMarketingComponentProperties._NitroPerkCardNitroHomeSection.ValueType  # 0
+        NITRO_PERK_CARD_NITRO_HOME_SECTION_REWARDS: PremiumMarketingComponentProperties._NitroPerkCardNitroHomeSection.ValueType  # 1
+        NITRO_PERK_CARD_NITRO_HOME_SECTION_BANNER: PremiumMarketingComponentProperties._NitroPerkCardNitroHomeSection.ValueType  # 2
+        NITRO_PERK_CARD_NITRO_HOME_SECTION_WHATS_NEW: PremiumMarketingComponentProperties._NitroPerkCardNitroHomeSection.ValueType  # 3
+
+    class NitroPerkCardNitroHomeSection(_NitroPerkCardNitroHomeSection, metaclass=_NitroPerkCardNitroHomeSectionEnumTypeWrapper): ...
+    NITRO_PERK_CARD_NITRO_HOME_SECTION_UNSPECIFIED: PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType  # 0
+    NITRO_PERK_CARD_NITRO_HOME_SECTION_REWARDS: PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType  # 1
+    NITRO_PERK_CARD_NITRO_HOME_SECTION_BANNER: PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType  # 2
+    NITRO_PERK_CARD_NITRO_HOME_SECTION_WHATS_NEW: PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType  # 3
 
     class _AnnouncementModalPerkIcon:
         ValueType = _typing.NewType("ValueType", _builtins.int)
@@ -3522,9 +3537,11 @@ class PremiumMarketingComponentProperties(_message.Message):
         THIRD_PARTY_LOGO_FIELD_NUMBER: _builtins.int
         PLACEMENTS_FIELD_NUMBER: _builtins.int
         POSITION_FIELD_NUMBER: _builtins.int
+        NITRO_HOME_SECTION_FIELD_NUMBER: _builtins.int
         header: _builtins.str
         description: _builtins.str
         position: _builtins.int
+        nitro_home_section: Global___PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType
         @_builtins.property
         def header_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
         @_builtins.property
@@ -3552,10 +3569,11 @@ class PremiumMarketingComponentProperties(_message.Message):
             third_party_logo: Global___PremiumMarketingComponentProperties.ThemeAwareAsset | None = ...,
             placements: _abc.Iterable[Global___PremiumMarketingComponentProperties.NitroPerkCardPlacement.ValueType] | None = ...,
             position: _builtins.int = ...,
+            nitro_home_section: Global___PremiumMarketingComponentProperties.NitroPerkCardNitroHomeSection.ValueType = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _typing.Literal["_background", b"_background", "_button", b"_button", "_description_localized", b"_description_localized", "_foreground", b"_foreground", "_header_localized", b"_header_localized", "_third_party_logo", b"_third_party_logo", "background", b"background", "button", b"button", "description_localized", b"description_localized", "foreground", b"foreground", "header_localized", b"header_localized", "third_party_logo", b"third_party_logo"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_background", b"_background", "_button", b"_button", "_description_localized", b"_description_localized", "_foreground", b"_foreground", "_header_localized", b"_header_localized", "_third_party_logo", b"_third_party_logo", "background", b"background", "button", b"button", "description", b"description", "description_localized", b"description_localized", "foreground", b"foreground", "header", b"header", "header_localized", b"header_localized", "placements", b"placements", "position", b"position", "third_party_logo", b"third_party_logo"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_background", b"_background", "_button", b"_button", "_description_localized", b"_description_localized", "_foreground", b"_foreground", "_header_localized", b"_header_localized", "_third_party_logo", b"_third_party_logo", "background", b"background", "button", b"button", "description", b"description", "description_localized", b"description_localized", "foreground", b"foreground", "header", b"header", "header_localized", b"header_localized", "nitro_home_section", b"nitro_home_section", "placements", b"placements", "position", b"position", "third_party_logo", b"third_party_logo"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         _WhichOneofReturnType__background: _TypeAlias = _typing.Literal["background"]  # noqa: Y015
         _WhichOneofArgType__background: _TypeAlias = _typing.Literal["_background", b"_background"]  # noqa: Y015
