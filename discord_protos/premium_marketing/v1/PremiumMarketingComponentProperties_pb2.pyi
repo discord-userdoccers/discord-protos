@@ -466,7 +466,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_WISHLIST_MOBILE_NUX_ACTION_SHEET: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 680
         DISMISSIBLE_CONTENT_WISHLIST_MOBILE_YOU_SCREEN_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 681
         DISMISSIBLE_CONTENT_GAME_CLAIM_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 682
-        DISMISSIBLE_CONTENT_EXPIRING_POWERUP_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 684
         DISMISSIBLE_CONTENT_REFERRAL_PROGRAM_POPOVER_V2: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 686
         DISMISSIBLE_CONTENT_QUEST_HOME_ENTRYPOINT_HERO_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 687
         DISMISSIBLE_CONTENT_GAME_DETECTION_CREATE_GAME_SERVER_NEW_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 689
@@ -1039,7 +1038,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_WISHLIST_MOBILE_NUX_ACTION_SHEET: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 680
     DISMISSIBLE_CONTENT_WISHLIST_MOBILE_YOU_SCREEN_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 681
     DISMISSIBLE_CONTENT_GAME_CLAIM_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 682
-    DISMISSIBLE_CONTENT_EXPIRING_POWERUP_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 684
     DISMISSIBLE_CONTENT_REFERRAL_PROGRAM_POPOVER_V2: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 686
     DISMISSIBLE_CONTENT_QUEST_HOME_ENTRYPOINT_HERO_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 687
     DISMISSIBLE_CONTENT_GAME_DETECTION_CREATE_GAME_SERVER_NEW_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 689

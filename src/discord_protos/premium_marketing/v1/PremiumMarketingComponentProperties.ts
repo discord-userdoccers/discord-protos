@@ -3407,10 +3407,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     GAME_CLAIM_COACHMARK = 682,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_EXPIRING_POWERUP_COACHMARK = 684;
-     */
-    EXPIRING_POWERUP_COACHMARK = 684,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_REFERRAL_PROGRAM_POPOVER_V2 = 686;
      */
     REFERRAL_PROGRAM_POPOVER_V2 = 686,
