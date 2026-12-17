@@ -1877,6 +1877,18 @@ export interface PremiumMarketingComponentProperties_ShopGiftIcon {
      * @generated from protobuf field: string trinket_animation = 1
      */
     trinketAnimation: string;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.Gradient gradient = 2
+     */
+    gradient?: PremiumMarketingComponentProperties_Gradient;
+    /**
+     * @generated from protobuf field: string tooltip_text = 3
+     */
+    tooltipText: string;
+    /**
+     * @generated from protobuf field: optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString tooltip_text_localized = 4
+     */
+    tooltipTextLocalized?: PremiumMarketingComponentProperties_LocalizedString;
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ButtonAction
@@ -4269,7 +4281,11 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE = 927;
      */
-    CLIPS_PROFILE_WIDGET_NUX_BADGE = 927
+    CLIPS_PROFILE_WIDGET_NUX_BADGE = 927,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER = 928;
+     */
+    CONJURE_CREATE_CHANNEL_BANNER = 928
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
@@ -9466,12 +9482,16 @@ export const PremiumMarketingComponentProperties_OrbsConfirmationModal = new Pre
 class PremiumMarketingComponentProperties_ShopGiftIcon$Type extends MessageType<PremiumMarketingComponentProperties_ShopGiftIcon> {
     constructor() {
         super("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.ShopGiftIcon", [
-            { no: 1, name: "trinket_animation", kind: "scalar", T: 9 /*ScalarType.STRING*/ }
+            { no: 1, name: "trinket_animation", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 2, name: "gradient", kind: "message", T: () => PremiumMarketingComponentProperties_Gradient },
+            { no: 3, name: "tooltip_text", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 4, name: "tooltip_text_localized", kind: "message", T: () => PremiumMarketingComponentProperties_LocalizedString }
         ]);
     }
     create(value?: PartialMessage<PremiumMarketingComponentProperties_ShopGiftIcon>): PremiumMarketingComponentProperties_ShopGiftIcon {
         const message = globalThis.Object.create((this.messagePrototype!));
         message.trinketAnimation = "";
+        message.tooltipText = "";
         if (value !== undefined)
             reflectionMergePartial<PremiumMarketingComponentProperties_ShopGiftIcon>(this, message, value);
         return message;
@@ -9483,6 +9503,15 @@ class PremiumMarketingComponentProperties_ShopGiftIcon$Type extends MessageType<
             switch (fieldNo) {
                 case /* string trinket_animation */ 1:
                     message.trinketAnimation = reader.string();
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.Gradient gradient */ 2:
+                    message.gradient = PremiumMarketingComponentProperties_Gradient.internalBinaryRead(reader, reader.uint32(), options, message.gradient);
+                    break;
+                case /* string tooltip_text */ 3:
+                    message.tooltipText = reader.string();
+                    break;
+                case /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString tooltip_text_localized */ 4:
+                    message.tooltipTextLocalized = PremiumMarketingComponentProperties_LocalizedString.internalBinaryRead(reader, reader.uint32(), options, message.tooltipTextLocalized);
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -9499,6 +9528,15 @@ class PremiumMarketingComponentProperties_ShopGiftIcon$Type extends MessageType<
         /* string trinket_animation = 1; */
         if (message.trinketAnimation !== "")
             writer.tag(1, WireType.LengthDelimited).string(message.trinketAnimation);
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.Gradient gradient = 2; */
+        if (message.gradient)
+            PremiumMarketingComponentProperties_Gradient.internalBinaryWrite(message.gradient, writer.tag(2, WireType.LengthDelimited).fork(), options).join();
+        /* string tooltip_text = 3; */
+        if (message.tooltipText !== "")
+            writer.tag(3, WireType.LengthDelimited).string(message.tooltipText);
+        /* optional discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.LocalizedString tooltip_text_localized = 4; */
+        if (message.tooltipTextLocalized)
+            PremiumMarketingComponentProperties_LocalizedString.internalBinaryWrite(message.tooltipTextLocalized, writer.tag(4, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

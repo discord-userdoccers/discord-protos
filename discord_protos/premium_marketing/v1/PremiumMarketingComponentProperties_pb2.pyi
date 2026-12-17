@@ -681,6 +681,7 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 925
         DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 926
         DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 927
+        DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 928
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1252,6 +1253,7 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 925
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 926
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 927
+    DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 928
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)
@@ -4004,17 +4006,35 @@ class PremiumMarketingComponentProperties(_message.Message):
         DESCRIPTOR: _descriptor.Descriptor
 
         TRINKET_ANIMATION_FIELD_NUMBER: _builtins.int
+        GRADIENT_FIELD_NUMBER: _builtins.int
+        TOOLTIP_TEXT_FIELD_NUMBER: _builtins.int
+        TOOLTIP_TEXT_LOCALIZED_FIELD_NUMBER: _builtins.int
         trinket_animation: _builtins.str
+        tooltip_text: _builtins.str
+        @_builtins.property
+        def gradient(self) -> Global___PremiumMarketingComponentProperties.Gradient: ...
+        @_builtins.property
+        def tooltip_text_localized(self) -> Global___PremiumMarketingComponentProperties.LocalizedString: ...
         def __init__(
             self,
             *,
             trinket_animation: _builtins.str = ...,
+            gradient: Global___PremiumMarketingComponentProperties.Gradient | None = ...,
+            tooltip_text: _builtins.str = ...,
+            tooltip_text_localized: Global___PremiumMarketingComponentProperties.LocalizedString | None = ...,
         ) -> None: ...
-        _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
+        _HasFieldArgType: _TypeAlias = _typing.Literal["_gradient", b"_gradient", "_tooltip_text_localized", b"_tooltip_text_localized", "gradient", b"gradient", "tooltip_text_localized", b"tooltip_text_localized"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["trinket_animation", b"trinket_animation"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_gradient", b"_gradient", "_tooltip_text_localized", b"_tooltip_text_localized", "gradient", b"gradient", "tooltip_text", b"tooltip_text", "tooltip_text_localized", b"tooltip_text_localized", "trinket_animation", b"trinket_animation"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
-        def WhichOneof(self, oneof_group: _Never) -> None: ...
+        _WhichOneofReturnType__gradient: _TypeAlias = _typing.Literal["gradient"]  # noqa: Y015
+        _WhichOneofArgType__gradient: _TypeAlias = _typing.Literal["_gradient", b"_gradient"]  # noqa: Y015
+        _WhichOneofReturnType__tooltip_text_localized: _TypeAlias = _typing.Literal["tooltip_text_localized"]  # noqa: Y015
+        _WhichOneofArgType__tooltip_text_localized: _TypeAlias = _typing.Literal["_tooltip_text_localized", b"_tooltip_text_localized"]  # noqa: Y015
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__gradient) -> _WhichOneofReturnType__gradient | None: ...
+        @_typing.overload
+        def WhichOneof(self, oneof_group: _WhichOneofArgType__tooltip_text_localized) -> _WhichOneofReturnType__tooltip_text_localized | None: ...
 
     CONTENT_IDENTIFIER_FIELD_NUMBER: _builtins.int
     IS_DEFAULT_BASE_FIELD_NUMBER: _builtins.int

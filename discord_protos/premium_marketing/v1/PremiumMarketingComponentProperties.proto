@@ -740,6 +740,7 @@ message PremiumMarketingComponentProperties {
     DISMISSIBLE_CONTENT_NITRO_HIGH_INTENT_NUDGE_TAB_CUE = 925;
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT = 926;
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE = 927;
+    DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER = 928;
   }
 
   message MobileBottomSheet {
@@ -1155,6 +1156,9 @@ message PremiumMarketingComponentProperties {
 
   message ShopGiftIcon {
     string trinket_animation = 1;
+    optional Gradient gradient = 2;
+    string tooltip_text = 3;
+    optional LocalizedString tooltip_text_localized = 4;
   }
 
   string content_identifier = 3;
