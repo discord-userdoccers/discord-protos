@@ -2933,12 +2933,37 @@ class UserData(_message.Message):
             def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
             def WhichOneof(self, oneof_group: _Never) -> None: ...
 
+        @_typing.final
+        class SubdivisionScoresEntry(_message.Message):
+            DESCRIPTOR: _descriptor.Descriptor
+
+            KEY_FIELD_NUMBER: _builtins.int
+            VALUE_FIELD_NUMBER: _builtins.int
+            key: _builtins.str
+            value: _builtins.float
+            def __init__(
+                self,
+                *,
+                key: _builtins.str = ...,
+                value: _builtins.float = ...,
+            ) -> None: ...
+            _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
+            def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
+            _ClearFieldArgType: _TypeAlias = _typing.Literal["key", b"key", "value", b"value"]  # noqa: Y015
+            def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
+            def WhichOneof(self, oneof_group: _Never) -> None: ...
+
         CALCULATED_COUNTRY_FIELD_NUMBER: _builtins.int
         LAST_CALCULATED_AT_FIELD_NUMBER: _builtins.int
         COUNTRY_OVERRIDE_FIELD_NUMBER: _builtins.int
         OVERRIDE_SET_AT_FIELD_NUMBER: _builtins.int
         COUNTRY_SCORES_FIELD_NUMBER: _builtins.int
+        CALCULATED_SUBDIVISION_FIELD_NUMBER: _builtins.int
+        SUBDIVISION_OVERRIDE_FIELD_NUMBER: _builtins.int
+        SUBDIVISION_SCORES_FIELD_NUMBER: _builtins.int
         calculated_country: _builtins.str
+        calculated_subdivision: _builtins.str
+        subdivision_override: _builtins.str
         @_builtins.property
         def last_calculated_at(self) -> _timestamp_pb2.Timestamp: ...
         @_builtins.property
@@ -2947,6 +2972,8 @@ class UserData(_message.Message):
         def override_set_at(self) -> _timestamp_pb2.Timestamp: ...
         @_builtins.property
         def country_scores(self) -> _containers.ScalarMap[_builtins.str, _builtins.float]: ...
+        @_builtins.property
+        def subdivision_scores(self) -> _containers.ScalarMap[_builtins.str, _builtins.float]: ...
         def __init__(
             self,
             *,
@@ -2955,10 +2982,13 @@ class UserData(_message.Message):
             country_override: _wrappers_pb2.StringValue | None = ...,
             override_set_at: _timestamp_pb2.Timestamp | None = ...,
             country_scores: _abc.Mapping[_builtins.str, _builtins.float] | None = ...,
+            calculated_subdivision: _builtins.str = ...,
+            subdivision_override: _builtins.str = ...,
+            subdivision_scores: _abc.Mapping[_builtins.str, _builtins.float] | None = ...,
         ) -> None: ...
         _HasFieldArgType: _TypeAlias = _typing.Literal["_country_override", b"_country_override", "_last_calculated_at", b"_last_calculated_at", "_override_set_at", b"_override_set_at", "country_override", b"country_override", "last_calculated_at", b"last_calculated_at", "override_set_at", b"override_set_at"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["_country_override", b"_country_override", "_last_calculated_at", b"_last_calculated_at", "_override_set_at", b"_override_set_at", "calculated_country", b"calculated_country", "country_override", b"country_override", "country_scores", b"country_scores", "last_calculated_at", b"last_calculated_at", "override_set_at", b"override_set_at"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["_country_override", b"_country_override", "_last_calculated_at", b"_last_calculated_at", "_override_set_at", b"_override_set_at", "calculated_country", b"calculated_country", "calculated_subdivision", b"calculated_subdivision", "country_override", b"country_override", "country_scores", b"country_scores", "last_calculated_at", b"last_calculated_at", "override_set_at", b"override_set_at", "subdivision_override", b"subdivision_override", "subdivision_scores", b"subdivision_scores"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
         _WhichOneofReturnType__country_override: _TypeAlias = _typing.Literal["country_override"]  # noqa: Y015
         _WhichOneofArgType__country_override: _TypeAlias = _typing.Literal["_country_override", b"_country_override"]  # noqa: Y015

@@ -1130,6 +1130,9 @@ message UserData {
     optional google.protobuf.StringValue country_override = 3;
     optional google.protobuf.Timestamp override_set_at = 4;
     map<string, float> country_scores = 5;
+    string calculated_subdivision = 6;
+    string subdivision_override = 7;
+    map<string, float> subdivision_scores = 8;
   }
 
   enum AnonymizationStatus {

@@ -722,6 +722,20 @@ export interface UserData_UserCountryData {
     countryScores: {
         [key: string]: number;
     };
+    /**
+     * @generated from protobuf field: string calculated_subdivision = 6
+     */
+    calculatedSubdivision: string;
+    /**
+     * @generated from protobuf field: string subdivision_override = 7
+     */
+    subdivisionOverride: string;
+    /**
+     * @generated from protobuf field: map<string, float> subdivision_scores = 8
+     */
+    subdivisionScores: {
+        [key: string]: number;
+    };
 }
 /**
  * @generated from protobuf message discord_protos.users.v1.UserData.AnonymizationInfo
@@ -6904,13 +6918,19 @@ class UserData_UserCountryData$Type extends MessageType<UserData_UserCountryData
             { no: 2, name: "last_calculated_at", kind: "message", T: () => Timestamp },
             { no: 3, name: "country_override", kind: "message", T: () => StringValue },
             { no: 4, name: "override_set_at", kind: "message", T: () => Timestamp },
-            { no: 5, name: "country_scores", kind: "map", K: 9 /*ScalarType.STRING*/, V: { kind: "scalar", T: 2 /*ScalarType.FLOAT*/ } }
+            { no: 5, name: "country_scores", kind: "map", K: 9 /*ScalarType.STRING*/, V: { kind: "scalar", T: 2 /*ScalarType.FLOAT*/ } },
+            { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 7, name: "subdivision_override", kind: "scalar", T: 9 /*ScalarType.STRING*/ },
+            { no: 8, name: "subdivision_scores", kind: "map", K: 9 /*ScalarType.STRING*/, V: { kind: "scalar", T: 2 /*ScalarType.FLOAT*/ } }
         ]);
     }
     create(value?: PartialMessage<UserData_UserCountryData>): UserData_UserCountryData {
         const message = globalThis.Object.create((this.messagePrototype!));
         message.calculatedCountry = "";
         message.countryScores = {};
+        message.calculatedSubdivision = "";
+        message.subdivisionOverride = "";
+        message.subdivisionScores = {};
         if (value !== undefined)
             reflectionMergePartial<UserData_UserCountryData>(this, message, value);
         return message;
@@ -6934,6 +6954,15 @@ class UserData_UserCountryData$Type extends MessageType<UserData_UserCountryData
                     break;
                 case /* map<string, float> country_scores */ 5:
                     this.binaryReadMap5(message.countryScores, reader, options);
+                    break;
+                case /* string calculated_subdivision */ 6:
+                    message.calculatedSubdivision = reader.string();
+                    break;
+                case /* string subdivision_override */ 7:
+                    message.subdivisionOverride = reader.string();
+                    break;
+                case /* map<string, float> subdivision_scores */ 8:
+                    this.binaryReadMap8(message.subdivisionScores, reader, options);
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -6962,6 +6991,22 @@ class UserData_UserCountryData$Type extends MessageType<UserData_UserCountryData
         }
         map[key ?? ""] = val ?? 0;
     }
+    private binaryReadMap8(map: UserData_UserCountryData["subdivisionScores"], reader: IBinaryReader, options: BinaryReadOptions): void {
+        let len = reader.uint32(), end = reader.pos + len, key: keyof UserData_UserCountryData["subdivisionScores"] | undefined, val: UserData_UserCountryData["subdivisionScores"][any] | undefined;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case 1:
+                    key = reader.string();
+                    break;
+                case 2:
+                    val = reader.float();
+                    break;
+                default: throw new globalThis.Error("unknown map entry field for discord_protos.users.v1.UserData.UserCountryData.subdivision_scores");
+            }
+        }
+        map[key ?? ""] = val ?? 0;
+    }
     internalBinaryWrite(message: UserData_UserCountryData, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
         /* string calculated_country = 1; */
         if (message.calculatedCountry !== "")
@@ -6978,6 +7023,15 @@ class UserData_UserCountryData$Type extends MessageType<UserData_UserCountryData
         /* map<string, float> country_scores = 5; */
         for (let k of globalThis.Object.keys(message.countryScores))
             writer.tag(5, WireType.LengthDelimited).fork().tag(1, WireType.LengthDelimited).string(k).tag(2, WireType.Bit32).float(message.countryScores[k]).join();
+        /* string calculated_subdivision = 6; */
+        if (message.calculatedSubdivision !== "")
+            writer.tag(6, WireType.LengthDelimited).string(message.calculatedSubdivision);
+        /* string subdivision_override = 7; */
+        if (message.subdivisionOverride !== "")
+            writer.tag(7, WireType.LengthDelimited).string(message.subdivisionOverride);
+        /* map<string, float> subdivision_scores = 8; */
+        for (let k of globalThis.Object.keys(message.subdivisionScores))
+            writer.tag(8, WireType.LengthDelimited).fork().tag(1, WireType.LengthDelimited).string(k).tag(2, WireType.Bit32).float(message.subdivisionScores[k]).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
