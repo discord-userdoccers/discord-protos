@@ -577,6 +577,15 @@ export interface UserData_PerkConfigAppIcons {
     allowedIconIds: string[];
 }
 /**
+ * @generated from protobuf message discord_protos.users.v1.UserData.PerkConfigCloudClips
+ */
+export interface UserData_PerkConfigCloudClips {
+    /**
+     * @generated from protobuf field: uint64 quota_bytes = 1
+     */
+    quotaBytes: bigint;
+}
+/**
  * @generated from protobuf message discord_protos.users.v1.UserData.PerkConfig
  */
 export interface UserData_PerkConfig {
@@ -613,6 +622,12 @@ export interface UserData_PerkConfig {
          * @generated from protobuf field: discord_protos.users.v1.UserData.PerkConfigAppIcons app_icons = 6
          */
         appIcons: UserData_PerkConfigAppIcons;
+    } | {
+        oneofKind: "cloudClips";
+        /**
+         * @generated from protobuf field: discord_protos.users.v1.UserData.PerkConfigCloudClips cloud_clips = 7
+         */
+        cloudClips: UserData_PerkConfigCloudClips;
     } | {
         oneofKind: undefined;
     };
@@ -6502,6 +6517,53 @@ class UserData_PerkConfigAppIcons$Type extends MessageType<UserData_PerkConfigAp
  */
 export const UserData_PerkConfigAppIcons = new UserData_PerkConfigAppIcons$Type();
 // @generated message type with reflection information, may provide speed optimized methods
+class UserData_PerkConfigCloudClips$Type extends MessageType<UserData_PerkConfigCloudClips> {
+    constructor() {
+        super("discord_protos.users.v1.UserData.PerkConfigCloudClips", [
+            { no: 1, name: "quota_bytes", kind: "scalar", T: 4 /*ScalarType.UINT64*/, L: 0 /*LongType.BIGINT*/ }
+        ]);
+    }
+    create(value?: PartialMessage<UserData_PerkConfigCloudClips>): UserData_PerkConfigCloudClips {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.quotaBytes = 0n;
+        if (value !== undefined)
+            reflectionMergePartial<UserData_PerkConfigCloudClips>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: UserData_PerkConfigCloudClips): UserData_PerkConfigCloudClips {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* uint64 quota_bytes */ 1:
+                    message.quotaBytes = reader.uint64().toBigInt();
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: UserData_PerkConfigCloudClips, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* uint64 quota_bytes = 1; */
+        if (message.quotaBytes !== 0n)
+            writer.tag(1, WireType.Varint).uint64(message.quotaBytes);
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.users.v1.UserData.PerkConfigCloudClips
+ */
+export const UserData_PerkConfigCloudClips = new UserData_PerkConfigCloudClips$Type();
+// @generated message type with reflection information, may provide speed optimized methods
 class UserData_PerkConfig$Type extends MessageType<UserData_PerkConfig> {
     constructor() {
         super("discord_protos.users.v1.UserData.PerkConfig", [
@@ -6510,6 +6572,7 @@ class UserData_PerkConfig$Type extends MessageType<UserData_PerkConfig> {
             { no: 4, name: "display_name_styles", kind: "message", oneof: "kind", T: () => UserData_PerkConfigDisplayNameStyles },
             { no: 5, name: "client_themes", kind: "message", oneof: "kind", T: () => UserData_PerkConfigClientThemes },
             { no: 6, name: "app_icons", kind: "message", oneof: "kind", T: () => UserData_PerkConfigAppIcons },
+            { no: 7, name: "cloud_clips", kind: "message", oneof: "kind", T: () => UserData_PerkConfigCloudClips },
             { no: 1, name: "source", kind: "enum", repeat: 1 /*RepeatType.PACKED*/, T: () => ["discord_protos.users.v1.UserData.PerkSource", UserData_PerkSource, "PERK_SOURCE_"] }
         ]);
     }
@@ -6556,6 +6619,12 @@ class UserData_PerkConfig$Type extends MessageType<UserData_PerkConfig> {
                         appIcons: UserData_PerkConfigAppIcons.internalBinaryRead(reader, reader.uint32(), options, (message.kind as any).appIcons)
                     };
                     break;
+                case /* discord_protos.users.v1.UserData.PerkConfigCloudClips cloud_clips */ 7:
+                    message.kind = {
+                        oneofKind: "cloudClips",
+                        cloudClips: UserData_PerkConfigCloudClips.internalBinaryRead(reader, reader.uint32(), options, (message.kind as any).cloudClips)
+                    };
+                    break;
                 case /* repeated discord_protos.users.v1.UserData.PerkSource source */ 1:
                     if (wireType === WireType.LengthDelimited)
                         for (let e = reader.int32() + reader.pos; reader.pos < e;)
@@ -6597,6 +6666,9 @@ class UserData_PerkConfig$Type extends MessageType<UserData_PerkConfig> {
         /* discord_protos.users.v1.UserData.PerkConfigAppIcons app_icons = 6; */
         if (message.kind.oneofKind === "appIcons")
             UserData_PerkConfigAppIcons.internalBinaryWrite(message.kind.appIcons, writer.tag(6, WireType.LengthDelimited).fork(), options).join();
+        /* discord_protos.users.v1.UserData.PerkConfigCloudClips cloud_clips = 7; */
+        if (message.kind.oneofKind === "cloudClips")
+            UserData_PerkConfigCloudClips.internalBinaryWrite(message.kind.cloudClips, writer.tag(7, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);

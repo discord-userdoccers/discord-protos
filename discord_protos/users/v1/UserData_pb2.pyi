@@ -2734,6 +2734,23 @@ class UserData(_message.Message):
         def WhichOneof(self, oneof_group: _Never) -> None: ...
 
     @_typing.final
+    class PerkConfigCloudClips(_message.Message):
+        DESCRIPTOR: _descriptor.Descriptor
+
+        QUOTA_BYTES_FIELD_NUMBER: _builtins.int
+        quota_bytes: _builtins.int
+        def __init__(
+            self,
+            *,
+            quota_bytes: _builtins.int = ...,
+        ) -> None: ...
+        _HasFieldArgType: _TypeAlias = _Never  # noqa: Y015
+        def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["quota_bytes", b"quota_bytes"]  # noqa: Y015
+        def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
+        def WhichOneof(self, oneof_group: _Never) -> None: ...
+
+    @_typing.final
     class PerkConfig(_message.Message):
         DESCRIPTOR: _descriptor.Descriptor
 
@@ -2742,6 +2759,7 @@ class UserData(_message.Message):
         DISPLAY_NAME_STYLES_FIELD_NUMBER: _builtins.int
         CLIENT_THEMES_FIELD_NUMBER: _builtins.int
         APP_ICONS_FIELD_NUMBER: _builtins.int
+        CLOUD_CLIPS_FIELD_NUMBER: _builtins.int
         SOURCE_FIELD_NUMBER: _builtins.int
         @_builtins.property
         def increased_file_upload_size(self) -> Global___UserData.PerkConfigIncreasedFileUploadSize: ...
@@ -2754,6 +2772,8 @@ class UserData(_message.Message):
         @_builtins.property
         def app_icons(self) -> Global___UserData.PerkConfigAppIcons: ...
         @_builtins.property
+        def cloud_clips(self) -> Global___UserData.PerkConfigCloudClips: ...
+        @_builtins.property
         def source(self) -> _containers.RepeatedScalarFieldContainer[Global___UserData.PerkSource.ValueType]: ...
         def __init__(
             self,
@@ -2763,13 +2783,14 @@ class UserData(_message.Message):
             display_name_styles: Global___UserData.PerkConfigDisplayNameStyles | None = ...,
             client_themes: Global___UserData.PerkConfigClientThemes | None = ...,
             app_icons: Global___UserData.PerkConfigAppIcons | None = ...,
+            cloud_clips: Global___UserData.PerkConfigCloudClips | None = ...,
             source: _abc.Iterable[Global___UserData.PerkSource.ValueType] | None = ...,
         ) -> None: ...
-        _HasFieldArgType: _TypeAlias = _typing.Literal["app_icons", b"app_icons", "client_themes", b"client_themes", "display_name_styles", b"display_name_styles", "increased_file_upload_size", b"increased_file_upload_size", "increased_guild_limit", b"increased_guild_limit", "kind", b"kind"]  # noqa: Y015
+        _HasFieldArgType: _TypeAlias = _typing.Literal["app_icons", b"app_icons", "client_themes", b"client_themes", "cloud_clips", b"cloud_clips", "display_name_styles", b"display_name_styles", "increased_file_upload_size", b"increased_file_upload_size", "increased_guild_limit", b"increased_guild_limit", "kind", b"kind"]  # noqa: Y015
         def HasField(self, field_name: _HasFieldArgType) -> _builtins.bool: ...
-        _ClearFieldArgType: _TypeAlias = _typing.Literal["app_icons", b"app_icons", "client_themes", b"client_themes", "display_name_styles", b"display_name_styles", "increased_file_upload_size", b"increased_file_upload_size", "increased_guild_limit", b"increased_guild_limit", "kind", b"kind", "source", b"source"]  # noqa: Y015
+        _ClearFieldArgType: _TypeAlias = _typing.Literal["app_icons", b"app_icons", "client_themes", b"client_themes", "cloud_clips", b"cloud_clips", "display_name_styles", b"display_name_styles", "increased_file_upload_size", b"increased_file_upload_size", "increased_guild_limit", b"increased_guild_limit", "kind", b"kind", "source", b"source"]  # noqa: Y015
         def ClearField(self, field_name: _ClearFieldArgType) -> None: ...
-        _WhichOneofReturnType_kind: _TypeAlias = _typing.Literal["increased_file_upload_size", "increased_guild_limit", "display_name_styles", "client_themes", "app_icons"]  # noqa: Y015
+        _WhichOneofReturnType_kind: _TypeAlias = _typing.Literal["increased_file_upload_size", "increased_guild_limit", "display_name_styles", "client_themes", "app_icons", "cloud_clips"]  # noqa: Y015
         _WhichOneofArgType_kind: _TypeAlias = _typing.Literal["kind", b"kind"]  # noqa: Y015
         def WhichOneof(self, oneof_group: _WhichOneofArgType_kind) -> _WhichOneofReturnType_kind | None: ...
 

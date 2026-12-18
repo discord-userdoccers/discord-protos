@@ -1086,6 +1086,10 @@ message UserData {
     repeated string allowed_icon_ids = 2 [packed = false];
   }
 
+  message PerkConfigCloudClips {
+    uint64 quota_bytes = 1;
+  }
+
   message PerkConfig {
     oneof kind {
       PerkConfigIncreasedFileUploadSize increased_file_upload_size = 2;
@@ -1093,6 +1097,7 @@ message UserData {
       PerkConfigDisplayNameStyles display_name_styles = 4;
       PerkConfigClientThemes client_themes = 5;
       PerkConfigAppIcons app_icons = 6;
+      PerkConfigCloudClips cloud_clips = 7;
     }
     repeated PerkSource source = 1;
   }
