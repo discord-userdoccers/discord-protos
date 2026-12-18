@@ -130,6 +130,10 @@ export interface PreloadedUserSettings {
      * @generated from protobuf field: optional discord_protos.discord_users.v1.PreloadedUserSettings.ConjureSettings conjure = 27
      */
     conjure?: PreloadedUserSettings_ConjureSettings;
+    /**
+     * @generated from protobuf field: optional discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings labs = 28
+     */
+    labs?: PreloadedUserSettings_LabsSettings;
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.Versions
@@ -1552,6 +1556,26 @@ export interface PreloadedUserSettings_ConjureSettings {
     };
 }
 /**
+ * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings
+ */
+export interface PreloadedUserSettings_LabSettings {
+    /**
+     * @generated from protobuf field: uint64 seen_at = 1
+     */
+    seenAt: bigint;
+}
+/**
+ * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings
+ */
+export interface PreloadedUserSettings_LabsSettings {
+    /**
+     * @generated from protobuf field: map<string, discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings> labs = 1
+     */
+    labs: {
+        [key: string]: PreloadedUserSettings_LabSettings;
+    };
+}
+/**
  * @generated from protobuf enum discord_protos.discord_users.v1.PreloadedUserSettings.InboxTab
  */
 export enum PreloadedUserSettings_InboxTab {
@@ -2035,7 +2059,8 @@ class PreloadedUserSettings$Type extends MessageType<PreloadedUserSettings> {
             { no: 24, name: "ads", kind: "message", T: () => PreloadedUserSettings_AdsSettings },
             { no: 25, name: "in_app_feedback_settings", kind: "message", T: () => PreloadedUserSettings_InAppFeedbackSettings },
             { no: 26, name: "app_version_settings", kind: "message", T: () => PreloadedUserSettings_AppVersionSettings },
-            { no: 27, name: "conjure", kind: "message", T: () => PreloadedUserSettings_ConjureSettings }
+            { no: 27, name: "conjure", kind: "message", T: () => PreloadedUserSettings_ConjureSettings },
+            { no: 28, name: "labs", kind: "message", T: () => PreloadedUserSettings_LabsSettings }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings>): PreloadedUserSettings {
@@ -2130,6 +2155,9 @@ class PreloadedUserSettings$Type extends MessageType<PreloadedUserSettings> {
                 case /* optional discord_protos.discord_users.v1.PreloadedUserSettings.ConjureSettings conjure */ 27:
                     message.conjure = PreloadedUserSettings_ConjureSettings.internalBinaryRead(reader, reader.uint32(), options, message.conjure);
                     break;
+                case /* optional discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings labs */ 28:
+                    message.labs = PreloadedUserSettings_LabsSettings.internalBinaryRead(reader, reader.uint32(), options, message.labs);
+                    break;
                 default:
                     let u = options.readUnknownField;
                     if (u === "throw")
@@ -2223,6 +2251,9 @@ class PreloadedUserSettings$Type extends MessageType<PreloadedUserSettings> {
         /* optional discord_protos.discord_users.v1.PreloadedUserSettings.ConjureSettings conjure = 27; */
         if (message.conjure)
             PreloadedUserSettings_ConjureSettings.internalBinaryWrite(message.conjure, writer.tag(27, WireType.LengthDelimited).fork(), options).join();
+        /* optional discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings labs = 28; */
+        if (message.labs)
+            PreloadedUserSettings_LabsSettings.internalBinaryWrite(message.labs, writer.tag(28, WireType.LengthDelimited).fork(), options).join();
         let u = options.writeUnknownFields;
         if (u !== false)
             (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
@@ -6772,3 +6803,117 @@ class PreloadedUserSettings_ConjureSettings$Type extends MessageType<PreloadedUs
  * @generated MessageType for protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.ConjureSettings
  */
 export const PreloadedUserSettings_ConjureSettings = new PreloadedUserSettings_ConjureSettings$Type();
+// @generated message type with reflection information, may provide speed optimized methods
+class PreloadedUserSettings_LabSettings$Type extends MessageType<PreloadedUserSettings_LabSettings> {
+    constructor() {
+        super("discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings", [
+            { no: 1, name: "seen_at", kind: "scalar", T: 4 /*ScalarType.UINT64*/, L: 0 /*LongType.BIGINT*/ }
+        ]);
+    }
+    create(value?: PartialMessage<PreloadedUserSettings_LabSettings>): PreloadedUserSettings_LabSettings {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.seenAt = 0n;
+        if (value !== undefined)
+            reflectionMergePartial<PreloadedUserSettings_LabSettings>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PreloadedUserSettings_LabSettings): PreloadedUserSettings_LabSettings {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* uint64 seen_at */ 1:
+                    message.seenAt = reader.uint64().toBigInt();
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    internalBinaryWrite(message: PreloadedUserSettings_LabSettings, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* uint64 seen_at = 1; */
+        if (message.seenAt !== 0n)
+            writer.tag(1, WireType.Varint).uint64(message.seenAt);
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings
+ */
+export const PreloadedUserSettings_LabSettings = new PreloadedUserSettings_LabSettings$Type();
+// @generated message type with reflection information, may provide speed optimized methods
+class PreloadedUserSettings_LabsSettings$Type extends MessageType<PreloadedUserSettings_LabsSettings> {
+    constructor() {
+        super("discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings", [
+            { no: 1, name: "labs", kind: "map", K: 9 /*ScalarType.STRING*/, V: { kind: "message", T: () => PreloadedUserSettings_LabSettings } }
+        ]);
+    }
+    create(value?: PartialMessage<PreloadedUserSettings_LabsSettings>): PreloadedUserSettings_LabsSettings {
+        const message = globalThis.Object.create((this.messagePrototype!));
+        message.labs = {};
+        if (value !== undefined)
+            reflectionMergePartial<PreloadedUserSettings_LabsSettings>(this, message, value);
+        return message;
+    }
+    internalBinaryRead(reader: IBinaryReader, length: number, options: BinaryReadOptions, target?: PreloadedUserSettings_LabsSettings): PreloadedUserSettings_LabsSettings {
+        let message = target ?? this.create(), end = reader.pos + length;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case /* map<string, discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings> labs */ 1:
+                    this.binaryReadMap1(message.labs, reader, options);
+                    break;
+                default:
+                    let u = options.readUnknownField;
+                    if (u === "throw")
+                        throw new globalThis.Error(`Unknown field ${fieldNo} (wire type ${wireType}) for ${this.typeName}`);
+                    let d = reader.skip(wireType);
+                    if (u !== false)
+                        (u === true ? UnknownFieldHandler.onRead : u)(this.typeName, message, fieldNo, wireType, d);
+            }
+        }
+        return message;
+    }
+    private binaryReadMap1(map: PreloadedUserSettings_LabsSettings["labs"], reader: IBinaryReader, options: BinaryReadOptions): void {
+        let len = reader.uint32(), end = reader.pos + len, key: keyof PreloadedUserSettings_LabsSettings["labs"] | undefined, val: PreloadedUserSettings_LabsSettings["labs"][any] | undefined;
+        while (reader.pos < end) {
+            let [fieldNo, wireType] = reader.tag();
+            switch (fieldNo) {
+                case 1:
+                    key = reader.string();
+                    break;
+                case 2:
+                    val = PreloadedUserSettings_LabSettings.internalBinaryRead(reader, reader.uint32(), options);
+                    break;
+                default: throw new globalThis.Error("unknown map entry field for discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings.labs");
+            }
+        }
+        map[key ?? ""] = val ?? PreloadedUserSettings_LabSettings.create();
+    }
+    internalBinaryWrite(message: PreloadedUserSettings_LabsSettings, writer: IBinaryWriter, options: BinaryWriteOptions): IBinaryWriter {
+        /* map<string, discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings> labs = 1; */
+        for (let k of globalThis.Object.keys(message.labs)) {
+            writer.tag(1, WireType.LengthDelimited).fork().tag(1, WireType.LengthDelimited).string(k);
+            writer.tag(2, WireType.LengthDelimited).fork();
+            PreloadedUserSettings_LabSettings.internalBinaryWrite(message.labs[k], writer, options);
+            writer.join().join();
+        }
+        let u = options.writeUnknownFields;
+        if (u !== false)
+            (u == true ? UnknownFieldHandler.onWrite : u)(this.typeName, message, writer);
+        return writer;
+    }
+}
+/**
+ * @generated MessageType for protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.LabsSettings
+ */
+export const PreloadedUserSettings_LabsSettings = new PreloadedUserSettings_LabsSettings$Type();

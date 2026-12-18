@@ -606,6 +606,14 @@ message PreloadedUserSettings {
     map<fixed64, ConjureProjectSettings> projects = 1;
   }
 
+  message LabSettings {
+    uint64 seen_at = 1;
+  }
+
+  message LabsSettings {
+    map<string, LabSettings> labs = 1;
+  }
+
   optional Versions versions = 1;
   optional InboxSettings inbox = 2;
   optional AllGuildSettings guilds = 3;
@@ -633,4 +641,5 @@ message PreloadedUserSettings {
   optional InAppFeedbackSettings in_app_feedback_settings = 25;
   optional AppVersionSettings app_version_settings = 26;
   optional ConjureSettings conjure = 27;
+  optional LabsSettings labs = 28;
 }
