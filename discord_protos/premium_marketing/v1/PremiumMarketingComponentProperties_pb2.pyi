@@ -190,7 +190,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_VC_TILE_ACTIVITIES_ENTRY_POINT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 167
         DISMISSIBLE_CONTENT_BURST_REACTION_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 169
         DISMISSIBLE_CONTENT_BURST_REACTIONS_REMOVE_MODAL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 170
-        DISMISSIBLE_CONTENT_CLIENT_THEMES_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 174
         DISMISSIBLE_CONTENT_STAGE_V2_UPSELL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 176
         DISMISSIBLE_CONTENT_QUEST_1_ENROLLMENT_TOOLTIP: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 177
         DISMISSIBLE_CONTENT_QUEST_1_GO_LIVE_BANNER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 179
@@ -252,8 +251,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_PREMIUM_TRIAL_OFFER_MOBILE_ACTION_SHEET: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 279
         DISMISSIBLE_CONTENT_MEDIA_CHANNEL_MULTIPLE_THUMBNAIL_NOTICE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 280
         DISMISSIBLE_CONTENT_CLIPS_ONBOARDING_GO_LIVE_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 281
-        DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 283
-        DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_NEW_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 284
         DISMISSIBLE_CONTENT_BROADCASTING_BROADCASTER_TOOLTIP: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 285
         DISMISSIBLE_CONTENT_BROADCASTING_VIEWER_TOOLTIP: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 286
         DISMISSIBLE_CONTENT_LAUNCH_PAD_PULL_TAB_NUX: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 289
@@ -346,7 +343,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_CONNECTIONS_NEW_CONSOLE_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 481
         DISMISSIBLE_CONTENT_REFERRAL_TRIAL_MOBILE_NITRO_HOME_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 482
         DISMISSIBLE_CONTENT_SOUNDMOJI_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 483
-        DISMISSIBLE_CONTENT_SOUNDMOJI_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 484
         DISMISSIBLE_CONTENT_REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 485
         DISMISSIBLE_CONTENT_TRIAL_NUX_EMOJI_BUTTON: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 486
         DISMISSIBLE_CONTENT_TRIAL_NUX_EMOJI_PICKER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 487
@@ -379,9 +375,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_NITRO_TENURE_BADGE_LEVEL_UP: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 544
         DISMISSIBLE_CONTENT_ROBLOX_CONNECTION_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 545
         DISMISSIBLE_CONTENT_CHANNEL_REORDER_MODAL_DISMISS_SETTING: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 547
-        DISMISSIBLE_CONTENT_CUSTOM_THEME_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 548
-        DISMISSIBLE_CONTENT_CLIENT_THEMES_APPEARANCE_SETTINGS_NEW_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 551
-        DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_NEW_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 552
         DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_GRADIENT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 554
         DISMISSIBLE_CONTENT_TIERLESS_BOOSTING_SYSTEM_MESSAGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 555
         DISMISSIBLE_CONTENT_GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 556
@@ -762,7 +755,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_VC_TILE_ACTIVITIES_ENTRY_POINT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 167
     DISMISSIBLE_CONTENT_BURST_REACTION_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 169
     DISMISSIBLE_CONTENT_BURST_REACTIONS_REMOVE_MODAL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 170
-    DISMISSIBLE_CONTENT_CLIENT_THEMES_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 174
     DISMISSIBLE_CONTENT_STAGE_V2_UPSELL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 176
     DISMISSIBLE_CONTENT_QUEST_1_ENROLLMENT_TOOLTIP: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 177
     DISMISSIBLE_CONTENT_QUEST_1_GO_LIVE_BANNER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 179
@@ -824,8 +816,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_PREMIUM_TRIAL_OFFER_MOBILE_ACTION_SHEET: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 279
     DISMISSIBLE_CONTENT_MEDIA_CHANNEL_MULTIPLE_THUMBNAIL_NOTICE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 280
     DISMISSIBLE_CONTENT_CLIPS_ONBOARDING_GO_LIVE_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 281
-    DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 283
-    DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_NEW_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 284
     DISMISSIBLE_CONTENT_BROADCASTING_BROADCASTER_TOOLTIP: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 285
     DISMISSIBLE_CONTENT_BROADCASTING_VIEWER_TOOLTIP: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 286
     DISMISSIBLE_CONTENT_LAUNCH_PAD_PULL_TAB_NUX: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 289
@@ -918,7 +908,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_CONNECTIONS_NEW_CONSOLE_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 481
     DISMISSIBLE_CONTENT_REFERRAL_TRIAL_MOBILE_NITRO_HOME_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 482
     DISMISSIBLE_CONTENT_SOUNDMOJI_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 483
-    DISMISSIBLE_CONTENT_SOUNDMOJI_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 484
     DISMISSIBLE_CONTENT_REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 485
     DISMISSIBLE_CONTENT_TRIAL_NUX_EMOJI_BUTTON: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 486
     DISMISSIBLE_CONTENT_TRIAL_NUX_EMOJI_PICKER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 487
@@ -951,9 +940,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_NITRO_TENURE_BADGE_LEVEL_UP: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 544
     DISMISSIBLE_CONTENT_ROBLOX_CONNECTION_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 545
     DISMISSIBLE_CONTENT_CHANNEL_REORDER_MODAL_DISMISS_SETTING: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 547
-    DISMISSIBLE_CONTENT_CUSTOM_THEME_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 548
-    DISMISSIBLE_CONTENT_CLIENT_THEMES_APPEARANCE_SETTINGS_NEW_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 551
-    DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_NEW_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 552
     DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_GRADIENT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 554
     DISMISSIBLE_CONTENT_TIERLESS_BOOSTING_SYSTEM_MESSAGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 555
     DISMISSIBLE_CONTENT_GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 556

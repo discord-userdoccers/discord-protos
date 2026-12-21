@@ -2319,10 +2319,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     BURST_REACTIONS_REMOVE_MODAL = 170,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIENT_THEMES_COACHMARK = 174;
-     */
-    CLIENT_THEMES_COACHMARK = 174,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_STAGE_V2_UPSELL = 176;
      */
     STAGE_V2_UPSELL = 176,
@@ -2566,14 +2562,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIPS_ONBOARDING_GO_LIVE_COACHMARK = 281;
      */
     CLIPS_ONBOARDING_GO_LIVE_COACHMARK = 281,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_COACHMARK = 283;
-     */
-    CUSTOM_APP_ICONS_COACHMARK = 283,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_APP_ICONS_NEW_BADGE = 284;
-     */
-    CUSTOM_APP_ICONS_NEW_BADGE = 284,
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_BROADCASTING_BROADCASTER_TOOLTIP = 285;
      */
@@ -2943,10 +2931,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     SOUNDMOJI_COACHMARK = 483,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_SOUNDMOJI_BADGE = 484;
-     */
-    SOUNDMOJI_BADGE = 484,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK = 485;
      */
     REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK = 485,
@@ -3074,18 +3058,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CHANNEL_REORDER_MODAL_DISMISS_SETTING = 547;
      */
     CHANNEL_REORDER_MODAL_DISMISS_SETTING = 547,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_THEME_COACHMARK = 548;
-     */
-    CUSTOM_THEME_COACHMARK = 548,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CLIENT_THEMES_APPEARANCE_SETTINGS_NEW_BADGE = 551;
-     */
-    CLIENT_THEMES_APPEARANCE_SETTINGS_NEW_BADGE = 551,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_NEW_BADGE = 552;
-     */
-    CUSTOM_THEME_ENTRYPOINT_NEW_BADGE = 552,
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CUSTOM_THEME_ENTRYPOINT_GRADIENT = 554;
      */
