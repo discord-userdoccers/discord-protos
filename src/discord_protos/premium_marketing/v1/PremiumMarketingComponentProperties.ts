@@ -3359,10 +3359,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      */
     PREMIUM_GROUP_POPOVER = 668,
     /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GAME_SERVER_HOSTING_NEW_PERK_AVAILABLE_COACHMARK = 672;
-     */
-    GAME_SERVER_HOSTING_NEW_PERK_AVAILABLE_COACHMARK = 672,
-    /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_BOOST_PROGRESS_BAR_ADMIN_COACHMARK = 674;
      */
     BOOST_PROGRESS_BAR_ADMIN_COACHMARK = 674,
@@ -3574,10 +3570,6 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER = 746;
      */
     NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER = 746,
-    /**
-     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_GAME_SERVER_NEW_GAMES_COACHMARK = 747;
-     */
-    GAME_SERVER_NEW_GAMES_COACHMARK = 747,
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD = 748;
      */

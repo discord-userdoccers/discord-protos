@@ -450,7 +450,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_GUILD_TAG_UPDATED_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 663
         DISMISSIBLE_CONTENT_TRIAL_FOR_ALL_2026_SETTINGS_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 667
         DISMISSIBLE_CONTENT_PREMIUM_GROUP_POPOVER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 668
-        DISMISSIBLE_CONTENT_GAME_SERVER_HOSTING_NEW_PERK_AVAILABLE_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 672
         DISMISSIBLE_CONTENT_BOOST_PROGRESS_BAR_ADMIN_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 674
         DISMISSIBLE_CONTENT_BOOST_PROGRESS_BAR_MEMBER_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 675
         DISMISSIBLE_CONTENT_SLAYER_STOREFRONT_XBOX_ANNOUNCEMENT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 677
@@ -504,7 +503,6 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_PREMIUM_GROUP_GIFT_SELECTION_UPSELL: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 744
         DISMISSIBLE_CONTENT_COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 745
         DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 746
-        DISMISSIBLE_CONTENT_GAME_SERVER_NEW_GAMES_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 747
         DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 748
         DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_POST_CALL_DISCONNECT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 749
         DISMISSIBLE_CONTENT_PROFILE_FRAME_USER_PROFILE_NEW_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 750
@@ -1016,7 +1014,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_GUILD_TAG_UPDATED_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 663
     DISMISSIBLE_CONTENT_TRIAL_FOR_ALL_2026_SETTINGS_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 667
     DISMISSIBLE_CONTENT_PREMIUM_GROUP_POPOVER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 668
-    DISMISSIBLE_CONTENT_GAME_SERVER_HOSTING_NEW_PERK_AVAILABLE_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 672
     DISMISSIBLE_CONTENT_BOOST_PROGRESS_BAR_ADMIN_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 674
     DISMISSIBLE_CONTENT_BOOST_PROGRESS_BAR_MEMBER_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 675
     DISMISSIBLE_CONTENT_SLAYER_STOREFRONT_XBOX_ANNOUNCEMENT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 677
@@ -1070,7 +1067,6 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_PREMIUM_GROUP_GIFT_SELECTION_UPSELL: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 744
     DISMISSIBLE_CONTENT_COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 745
     DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 746
-    DISMISSIBLE_CONTENT_GAME_SERVER_NEW_GAMES_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 747
     DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 748
     DISMISSIBLE_CONTENT_NOTIFICATION_NUDGE_POST_CALL_DISCONNECT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 749
     DISMISSIBLE_CONTENT_PROFILE_FRAME_USER_PROFILE_NEW_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 750
