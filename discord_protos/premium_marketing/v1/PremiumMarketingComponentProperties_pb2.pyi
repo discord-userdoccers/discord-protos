@@ -675,6 +675,7 @@ class PremiumMarketingComponentProperties(_message.Message):
         DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 926
         DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 927
         DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 928
+        DISMISSIBLE_CONTENT_LABS_NITRO_TAB_COACHMARK: PremiumMarketingComponentProperties._DismissibleContent.ValueType  # 929
 
     class DismissibleContent(_DismissibleContent, metaclass=_DismissibleContentEnumTypeWrapper): ...
     DISMISSIBLE_CONTENT_UNSPECIFIED: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 0
@@ -1240,6 +1241,7 @@ class PremiumMarketingComponentProperties(_message.Message):
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_POPOUT: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 926
     DISMISSIBLE_CONTENT_CLIPS_PROFILE_WIDGET_NUX_BADGE: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 927
     DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 928
+    DISMISSIBLE_CONTENT_LABS_NITRO_TAB_COACHMARK: PremiumMarketingComponentProperties.DismissibleContent.ValueType  # 929
 
     class _AssetVariant:
         ValueType = _typing.NewType("ValueType", _builtins.int)

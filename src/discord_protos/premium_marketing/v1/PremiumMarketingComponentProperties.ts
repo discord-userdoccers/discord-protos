@@ -4257,7 +4257,11 @@ export enum PremiumMarketingComponentProperties_DismissibleContent {
     /**
      * @generated from protobuf enum value: DISMISSIBLE_CONTENT_CONJURE_CREATE_CHANNEL_BANNER = 928;
      */
-    CONJURE_CREATE_CHANNEL_BANNER = 928
+    CONJURE_CREATE_CHANNEL_BANNER = 928,
+    /**
+     * @generated from protobuf enum value: DISMISSIBLE_CONTENT_LABS_NITRO_TAB_COACHMARK = 929;
+     */
+    LABS_NITRO_TAB_COACHMARK = 929
 }
 /**
  * @generated from protobuf enum discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties.AssetVariant
