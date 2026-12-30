@@ -1554,6 +1554,10 @@ export interface PreloadedUserSettings_ConjureSettings {
     projects: {
         [key: string]: PreloadedUserSettings_ConjureProjectSettings;
     };
+    /**
+     * @generated from protobuf field: repeated fixed64 pinned_project_ids = 2
+     */
+    pinnedProjectIds: bigint[];
 }
 /**
  * @generated from protobuf message discord_protos.discord_users.v1.PreloadedUserSettings.LabSettings
@@ -6740,12 +6744,14 @@ export const PreloadedUserSettings_ConjureProjectSettings = new PreloadedUserSet
 class PreloadedUserSettings_ConjureSettings$Type extends MessageType<PreloadedUserSettings_ConjureSettings> {
     constructor() {
         super("discord_protos.discord_users.v1.PreloadedUserSettings.ConjureSettings", [
-            { no: 1, name: "projects", kind: "map", K: 6 /*ScalarType.FIXED64*/, V: { kind: "message", T: () => PreloadedUserSettings_ConjureProjectSettings } }
+            { no: 1, name: "projects", kind: "map", K: 6 /*ScalarType.FIXED64*/, V: { kind: "message", T: () => PreloadedUserSettings_ConjureProjectSettings } },
+            { no: 2, name: "pinned_project_ids", kind: "scalar", repeat: 1 /*RepeatType.PACKED*/, T: 6 /*ScalarType.FIXED64*/, L: 0 /*LongType.BIGINT*/ }
         ]);
     }
     create(value?: PartialMessage<PreloadedUserSettings_ConjureSettings>): PreloadedUserSettings_ConjureSettings {
         const message = globalThis.Object.create((this.messagePrototype!));
         message.projects = {};
+        message.pinnedProjectIds = [];
         if (value !== undefined)
             reflectionMergePartial<PreloadedUserSettings_ConjureSettings>(this, message, value);
         return message;
@@ -6757,6 +6763,13 @@ class PreloadedUserSettings_ConjureSettings$Type extends MessageType<PreloadedUs
             switch (fieldNo) {
                 case /* map<fixed64, discord_protos.discord_users.v1.PreloadedUserSettings.ConjureProjectSettings> projects */ 1:
                     this.binaryReadMap1(message.projects, reader, options);
+                    break;
+                case /* repeated fixed64 pinned_project_ids */ 2:
+                    if (wireType === WireType.LengthDelimited)
+                        for (let e = reader.int32() + reader.pos; reader.pos < e;)
+                            message.pinnedProjectIds.push(reader.fixed64().toBigInt());
+                    else
+                        message.pinnedProjectIds.push(reader.fixed64().toBigInt());
                     break;
                 default:
                     let u = options.readUnknownField;
@@ -6792,6 +6805,13 @@ class PreloadedUserSettings_ConjureSettings$Type extends MessageType<PreloadedUs
             writer.tag(2, WireType.LengthDelimited).fork();
             PreloadedUserSettings_ConjureProjectSettings.internalBinaryWrite(message.projects[k], writer, options);
             writer.join().join();
+        }
+        /* repeated fixed64 pinned_project_ids = 2; */
+        if (message.pinnedProjectIds.length) {
+            writer.tag(2, WireType.LengthDelimited).fork();
+            for (let i = 0; i < message.pinnedProjectIds.length; i++)
+                writer.fixed64(message.pinnedProjectIds[i]);
+            writer.join();
         }
         let u = options.writeUnknownFields;
         if (u !== false)
